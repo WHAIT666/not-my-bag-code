@@ -1,0 +1,5 @@
+{
+  "name": "NotMyBag.UI",
+  "rootNamespace": "NotMyBag.UI",
+  "references": ["NotMyBag.Rules", "NotMyBag.Text", "NotMyBag.Client", "NotMyBag.Match", "NotMyBag.Net", "NotMyBag.Steam", "NotMyBag.Voice", "NotMyBag.Audio", "NotMyBag.MicTest", "FishNet.Runtime", "GameKit.Dependencies", "Unity.InputSystem"]
+}

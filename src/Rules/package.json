@@ -1,0 +1,7 @@
+{
+  "name": "com.notmybag.rules",
+  "version": "0.1.0",
+  "displayName": "Not My Bag Rules",
+  "description": "Engine-free round rules, shared with the dotnet tests.",
+  "unity": "6000.7"
+}

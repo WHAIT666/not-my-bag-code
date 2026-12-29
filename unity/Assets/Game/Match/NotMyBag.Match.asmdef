@@ -1,0 +1,5 @@
+{
+  "name": "NotMyBag.Match",
+  "rootNamespace": "NotMyBag.Match",
+  "references": ["NotMyBag.Rules", "NotMyBag.Text", "NotMyBag.Client", "NotMyBag.Net", "FishNet.Runtime", "GameKit.Dependencies", "Unity.InputSystem"]
+}

@@ -1,0 +1,22 @@
+{
+  "creditos.title": {
+    "en": "Credits",
+    "pt-PT": "Créditos",
+    "pt-BR": "Créditos"
+  },
+  "creditos.made_by": {
+    "en": "A game by Outage Studios",
+    "pt-PT": "Um jogo da Outage Studios",
+    "pt-BR": "Um jogo da Outage Studios"
+  },
+  "creditos.tools": {
+    "en": "Code, models and text by AI agents (Claude), under direction, with Unity and Blender. Sounds, voices and music made with ElevenLabs.",
+    "pt-PT": "Código, modelos e textos de agentes de IA (Claude), sob direção, com Unity e Blender. Sons, vozes e música feitos com ElevenLabs.",
+    "pt-BR": "Código, modelos e textos de agentes de IA (Claude), sob direção, com Unity e Blender. Sons, vozes e música feitos com ElevenLabs."
+  },
+  "creditos.thanks": {
+    "en": "Thank you for hiding the cheese.",
+    "pt-PT": "Obrigado por esconderes o queijo.",
+    "pt-BR": "Obrigado por esconder o queijo."
+  }
+}

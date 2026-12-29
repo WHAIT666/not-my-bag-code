@@ -1,0 +1,122 @@
+{
+  "julgamento.braked": {
+    "en": "The train brakes! Hands still",
+    "pt-PT": "Travagem! Mãos quietas",
+    "pt-BR": "Freada! Mãos paradas"
+  },
+  "julgamento.caught": {
+    "en": "{person} was caught",
+    "pt-PT": "{person}, em flagrante",
+    "pt-BR": "{person}, em flagrante"
+  },
+  "julgamento.title": {
+    "en": "{trial} of {trials} · {item}",
+    "pt-PT": "{trial} de {trials} · {item}",
+    "pt-BR": "{trial} de {trials} · {item}"
+  },
+  "julgamento.in_hands_mine": {
+    "en": "Found in your hands",
+    "pt-PT": "Encontrado nas tuas mãos",
+    "pt-BR": "Encontrado nas suas mãos"
+  },
+  "julgamento.in_hands_of": {
+    "en": "Found in {person}'s hands",
+    "pt-PT": "Encontrado nas mãos de {person}",
+    "pt-BR": "Encontrado nas mãos de {person}"
+  },
+  "julgamento.discuss": {
+    "en": "Talk",
+    "pt-PT": "Discutir",
+    "pt-BR": "Discutir"
+  },
+  "julgamento.vote": {
+    "en": "Vote",
+    "pt-PT": "Votar",
+    "pt-BR": "Votar"
+  },
+  "julgamento.my_vote": {
+    "en": "Your vote: {person}",
+    "pt-PT": "O teu voto: {person}",
+    "pt-BR": "O seu voto: {person}"
+  },
+  "julgamento.convicted": {
+    "en": "The group convicted {person}",
+    "pt-PT": "O grupo condenou {person}",
+    "pt-BR": "O grupo condenou {person}"
+  },
+  "julgamento.nobody": {
+    "en": "Nobody was convicted",
+    "pt-PT": "Ninguém foi condenado",
+    "pt-BR": "Ninguém foi condenado"
+  },
+  "julgamento.skip": {
+    "en": "Skip",
+    "pt-PT": "Saltar",
+    "pt-BR": "Pular"
+  },
+  "julgamento.in_bag_mine": {
+    "en": "Found in your bag",
+    "pt-PT": "Encontrado na tua mala",
+    "pt-BR": "Encontrado na sua mala"
+  },
+  "julgamento.in_bag_of": {
+    "en": "Found in {person}'s bag",
+    "pt-PT": "Encontrado na mala de {person}",
+    "pt-BR": "Encontrado na mala de {person}"
+  },
+  "julgamento.caught_mine": {
+    "en": "You were caught in the act",
+    "pt-PT": "Apanharam-te em flagrante",
+    "pt-BR": "Pegaram você em flagrante"
+  },
+  "julgamento.empty": {
+    "en": "Nothing inside",
+    "pt-PT": "Vazia",
+    "pt-BR": "Vazia"
+  },
+  "julgamento.guess": {
+    "en": "Guess",
+    "pt-PT": "Palpite",
+    "pt-BR": "Palpite"
+  },
+  "julgamento.name": {
+    "en": "Other name",
+    "pt-PT": "Outro nome",
+    "pt-BR": "Outro nome"
+  },
+  "julgamento.ask_vote": {
+    "en": "Whose is it? Vote in secret",
+    "pt-PT": "De quem é? Vota em segredo",
+    "pt-BR": "De quem é? Vote em segredo"
+  },
+  "julgamento.ask_guess": {
+    "en": "Secret guess: whose is it?",
+    "pt-PT": "Palpite secreto: de quem é?",
+    "pt-BR": "Palpite secreto: de quem é?"
+  },
+  "julgamento.how_keys": {
+    "en": "1 to 6, or arrows and Enter",
+    "pt-PT": "1 a 6, ou setas e Enter",
+    "pt-BR": "1 a 6, ou setas e Enter"
+  },
+  "julgamento.how_pad": {
+    "en": "Stick, then A",
+    "pt-PT": "Analógico e A",
+    "pt-BR": "Analógico e A"
+  },
+  "julgamento.my_guess": {
+    "en": "Your guess: {person}",
+    "pt-PT": "O teu palpite: {person}",
+    "pt-BR": "O seu palpite: {person}"
+  },
+  "julgamento.hint_ask": {
+    "en": "Whose is it? Talk it over: whoever votes for the owner gets coins.",
+    "pt-PT": "De quem é? Discutam: quem acertar no dono ganha moedas.",
+    "pt-BR": "De quem é? Discutam: quem acertar o dono ganha moedas."
+  },
+  "julgamento.convicted_mine": {
+    "en": "The group convicted you",
+    "pt-PT": "O grupo condenou-te",
+    "pt-BR": "O grupo condenou você"
+  }
+}

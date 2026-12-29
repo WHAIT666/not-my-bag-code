@@ -1,0 +1,1109 @@
+[
+ {
+  "name": "train_idle_loop",
+  "reach": 0,
+  "seconds": 20.0,
+  "loop": true,
+  "takes": 1,
+  "level": -42,
+  "prompt": "Old steam-era train standing still at a station at night, faint steam hiss, slow ticking of cooling metal, low steady hum, distant and calm, no voices, no music"
+ },
+ {
+  "name": "train_depart",
+  "reach": 0,
+  "seconds": 4.0,
+  "loop": false,
+  "takes": 1,
+  "level": -24,
+  "prompt": "Heavy old passenger train starting to move, couplings taking the strain one after another, slow first wheel clacks, heard from inside a wooden carriage, no horn, no voices"
+ },
+ {
+  "name": "train_wheels_loop",
+  "reach": 0,
+  "seconds": 20.0,
+  "loop": true,
+  "takes": 1,
+  "level": -38,
+  "prompt": "Steady low rumble of an old passenger train heard from inside a wooden carriage, soft regular rail joints, warm and muffled, mostly low frequencies, constant level, no squeal, no horn, no voices"
+ },
+ {
+  "name": "train_wheels_tunnel_loop",
+  "reach": 0,
+  "seconds": 20.0,
+  "loop": true,
+  "takes": 1,
+  "level": -32,
+  "prompt": "Old passenger train running through a tunnel heard from inside a wooden carriage, dense boxed-in roar, low and heavy, short close reverberation, constant level, no horn, no voices"
+ },
+ {
+  "name": "train_creak",
+  "reach": 0,
+  "seconds": 1.2,
+  "loop": false,
+  "takes": 3,
+  "level": -36,
+  "prompt": "Single slow creak of old varnished timber flexing in a moving carriage, low and soft, no click, no metal, no voices"
+ },
+ {
+  "name": "train_tunnel_near",
+  "reach": 0,
+  "seconds": 2.0,
+  "loop": false,
+  "takes": 1,
+  "level": -18,
+  "prompt": "Deep swelling low rumble and air pressure building up, felt more than heard, slowly rising, no whistle, no high frequencies, no voices"
+ },
+ {
+  "name": "train_whistle",
+  "reach": 0,
+  "seconds": 1.6,
+  "loop": false,
+  "takes": 1,
+  "level": -18,
+  "prompt": "Single steam locomotive whistle, chord of several pipes, heard from inside the carriage through closed windows, slightly muffled, quick start and natural end, no voices"
+ },
+ {
+  "name": "train_tunnel_in",
+  "reach": 0,
+  "seconds": 1.0,
+  "loop": false,
+  "takes": 1,
+  "level": -22,
+  "prompt": "Sudden thump of air as a train enters a tunnel, dull pressure hit then closed-in roar, heard from inside a carriage, no whistle, no voices"
+ },
+ {
+  "name": "train_tunnel_out",
+  "reach": 0,
+  "seconds": 1.2,
+  "loop": false,
+  "takes": 1,
+  "level": -24,
+  "prompt": "Train leaving a tunnel heard from inside, boxed-in roar opening suddenly into quiet open air, soft whoosh, no whistle, no voices"
+ },
+ {
+  "name": "train_brake",
+  "reach": 0,
+  "seconds": 3.5,
+  "loop": false,
+  "takes": 1,
+  "level": -14,
+  "prompt": "Emergency brake on a heavy old train, loud harsh iron squeal from the very first instant, slowing down, then one big jolt of carriages bumping and a short hiss of steam, no voices"
+ },
+ {
+  "name": "door_open",
+  "reach": 10.0,
+  "seconds": 0.8,
+  "loop": false,
+  "takes": 2,
+  "level": -26,
+  "prompt": "Wooden sliding door rolling open on a small metal rail, light and quick, soft stop at the end, dry close recording, no music, no voices"
+ },
+ {
+  "name": "door_close",
+  "reach": 10.0,
+  "seconds": 0.8,
+  "loop": false,
+  "takes": 2,
+  "level": -26,
+  "prompt": "Wooden sliding door rolling shut on a small metal rail, firm wooden knock at the end, dry close recording, no music, no voices"
+ },
+ {
+  "name": "door_bump",
+  "reach": 10.0,
+  "seconds": 0.5,
+  "loop": false,
+  "takes": 1,
+  "level": -28,
+  "prompt": "Wooden sliding door bumping softly into cloth and stopping, dull padded thud, dry close recording, no music, no voices"
+ },
+ {
+  "name": "bag_latch",
+  "reach": 5.0,
+  "seconds": 0.6,
+  "loop": false,
+  "takes": 3,
+  "level": -18,
+  "prompt": "One small brass spring latch snapping open once, single bright crisp metallic click, close-mic, dry"
+ },
+ {
+  "name": "bag_lid_open",
+  "reach": 3.0,
+  "seconds": 0.7,
+  "loop": false,
+  "takes": 2,
+  "level": -28,
+  "prompt": "Stiff leather suitcase lid lifted open, leather creak and soft hinge, dry close recording, no music, no voices"
+ },
+ {
+  "name": "bag_close",
+  "reach": 3.0,
+  "seconds": 0.6,
+  "loop": false,
+  "takes": 2,
+  "level": -28,
+  "prompt": "Leather suitcase lid dropped shut, soft leather thump and one small metallic click, dry close recording, no music, no voices"
+ },
+ {
+  "name": "bag_put",
+  "reach": 0,
+  "seconds": 0.5,
+  "loop": false,
+  "takes": 2,
+  "level": -28,
+  "prompt": "Something wrapped in cloth pushed down among folded clothes, soft fabric rustle and dull pat, dry close recording, no music, no voices"
+ },
+ {
+  "name": "bag_take",
+  "reach": 0,
+  "seconds": 0.5,
+  "loop": false,
+  "takes": 2,
+  "level": -28,
+  "prompt": "Something wrapped in cloth pulled out from folded clothes, quick soft fabric rustle, dry close recording, no music, no voices"
+ },
+ {
+  "name": "bag_seal",
+  "reach": 8.0,
+  "seconds": 1.1,
+  "loop": false,
+  "takes": 1,
+  "level": -22,
+  "prompt": "One short firm stroke of chalk on stiff leather, dry gritty scrape, close-mic, dry"
+ },
+ {
+  "name": "bag_locked",
+  "reach": 0,
+  "seconds": 0.5,
+  "loop": false,
+  "takes": 1,
+  "level": -28,
+  "prompt": "Locked suitcase latch tried once and refusing, small dull metallic rattle, dry close recording, no music, no voices"
+ },
+ {
+  "name": "bag_alive",
+  "reach": 3.0,
+  "seconds": 0.8,
+  "loop": false,
+  "takes": 4,
+  "level": -28,
+  "prompt": "Small claws scratching quickly on the inside of a leather box, muffled, restless, close-mic, dry, no animal call"
+ },
+ {
+  "name": "item_cuckoo",
+  "reach": 12.0,
+  "seconds": 1.4,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Old wall clock cuckoo calling once, two high wooden flute notes with a small bellows breath and a tiny wooden flap, bright and clear, dry close recording, no music, no voices"
+ },
+ {
+  "name": "item_alarm",
+  "reach": 12.0,
+  "seconds": 1.4,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Small wind-up alarm clock ringing in a short burst, fast rattling hammer between two little bells, tinny and nervous, stops abruptly, dry close recording, no music, no voices"
+ },
+ {
+  "name": "item_flies_loop",
+  "reach": 3.0,
+  "seconds": 10.0,
+  "loop": true,
+  "takes": 1,
+  "level": -34,
+  "prompt": "A few flies buzzing lazily around in a quiet room, thin uneven buzz, close, constant, no voices, no music"
+ },
+ {
+  "name": "item_chicken",
+  "reach": 5.0,
+  "seconds": 0.8,
+  "loop": false,
+  "takes": 3,
+  "level": -26,
+  "prompt": "One hen, a single soft questioning bwaaak rising in pitch, close-mic, dry, quiet room"
+ },
+ {
+  "name": "item_frog",
+  "reach": 3.0,
+  "seconds": 0.6,
+  "loop": false,
+  "takes": 2,
+  "level": -28,
+  "prompt": "Single short frog croak from inside a glass jar, small, hollow and wet, dry close recording, no music, no voices"
+ },
+ {
+  "name": "item_bucket",
+  "reach": 3.0,
+  "seconds": 0.8,
+  "loop": false,
+  "takes": 2,
+  "level": -30,
+  "prompt": "Thick liquid sloshing once in a half full metal bucket, thin handle squeak, dry close recording, no music, no voices"
+ },
+ {
+  "name": "item_down_small",
+  "reach": 0,
+  "seconds": 0.5,
+  "loop": false,
+  "takes": 1,
+  "level": -22,
+  "prompt": "Small solid object placed firmly on a wooden table, short clean knock, dry close recording, no music, no voices"
+ },
+ {
+  "name": "item_down_large",
+  "reach": 0,
+  "seconds": 0.7,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Heavy bulky object set down on a wooden table, deep wooden thud with slight rattle, dry close recording, no music, no voices"
+ },
+ {
+  "name": "item_pass",
+  "reach": 0,
+  "seconds": 0.7,
+  "loop": false,
+  "takes": 1,
+  "level": -28,
+  "prompt": "Something changing hands quickly, two short brushes of cloth sleeves, dry close recording, no music, no voices"
+ },
+ {
+  "name": "item_pocket",
+  "reach": 0,
+  "seconds": 0.5,
+  "loop": false,
+  "takes": 1,
+  "level": -30,
+  "prompt": "Something slipped into a heavy wool coat pocket, soft fabric rustle, dry close recording, no music, no voices"
+ },
+ {
+  "name": "item_refused",
+  "reach": 0,
+  "seconds": 0.5,
+  "loop": false,
+  "takes": 1,
+  "level": -28,
+  "prompt": "Hand patting a thick wool coat once, one soft dull thump, close-mic, dry"
+ },
+ {
+  "name": "service_bell",
+  "reach": 0,
+  "seconds": 0.6,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Old brass reception desk bell tapped once, one round mellow ding in a medium pitch, close-mic, dry"
+ },
+ {
+  "name": "service_curtain",
+  "reach": 8.0,
+  "seconds": 0.6,
+  "loop": false,
+  "takes": 2,
+  "level": -28,
+  "prompt": "Heavy velvet curtain pulled quickly along a metal rod, small rings sliding, dry close recording, no music, no voices"
+ },
+ {
+  "name": "service_coin",
+  "reach": 8.0,
+  "seconds": 0.7,
+  "loop": false,
+  "takes": 1,
+  "level": -24,
+  "prompt": "Single coin dropped on a small china saucer, bright clink and short spin to rest, dry close recording, no music, no voices"
+ },
+ {
+  "name": "service_complaint",
+  "reach": 10.0,
+  "seconds": 1.5,
+  "loop": false,
+  "takes": 4,
+  "level": -22,
+  "prompt": "Gaspar: 1. [grumpy old man, muttering, offended, quickly] Lodrash zhulka, hmpf! 2. [grumbling, impatient, quickly] Dzonkra plimsh, pfah! 3. [grumbling, offended, quickly] Drufna zhorp, hmpf! 4. [muttering, exasperated, quickly] Orbla drozh, hmpf!"
+ },
+ {
+  "name": "service_not_soup",
+  "reach": 16.0,
+  "seconds": 1.4,
+  "loop": false,
+  "takes": 2,
+  "level": -16,
+  "prompt": "Gaspar: 1. [shouting, outraged] Ozhvi ZHLUPna! 2. [shouting, disgusted] Ezh! ZHLUPna!"
+ },
+ {
+  "name": "tray_pick",
+  "reach": 6.0,
+  "seconds": 0.6,
+  "loop": false,
+  "takes": 1,
+  "level": -28,
+  "prompt": "Metal serving tray lifted off a wooden counter with one light rattle of a spoon, dry close recording, no music, no voices"
+ },
+ {
+  "name": "tray_fill",
+  "reach": 5.0,
+  "seconds": 1.2,
+  "loop": false,
+  "takes": 1,
+  "level": -28,
+  "prompt": "Ladle pouring thick soup into a china bowl, short warm glug, dry close recording, no music, no voices"
+ },
+ {
+  "name": "tray_return",
+  "reach": 6.0,
+  "seconds": 0.6,
+  "loop": false,
+  "takes": 1,
+  "level": -28,
+  "prompt": "Metal serving tray set down on a wooden counter, flat clatter, dry close recording, no music, no voices"
+ },
+ {
+  "name": "tray_lid",
+  "reach": 3.0,
+  "seconds": 0.6,
+  "loop": false,
+  "takes": 2,
+  "level": -28,
+  "prompt": "Domed metal food cover moved on a metal tray, light round ringing touch, short, dry close recording, no music, no voices"
+ },
+ {
+  "name": "serve_soup",
+  "reach": 4.0,
+  "seconds": 2.0,
+  "loop": false,
+  "takes": 1,
+  "level": -28,
+  "prompt": "China soup bowl set down on a wooden table, then a spoon clinking gently against the china a few times, close-mic, dry"
+ },
+ {
+  "name": "serve_window",
+  "reach": 5.0,
+  "seconds": 4.0,
+  "loop": false,
+  "takes": 1,
+  "level": -26,
+  "prompt": "Old train window being pushed shut slowly, stiff wooden frame grinding, wind whistle fading until it seals, no music, no voices"
+ },
+ {
+  "name": "serve_bed",
+  "reach": 5.0,
+  "seconds": 3.0,
+  "loop": false,
+  "takes": 1,
+  "level": -28,
+  "prompt": "Two people making a bunk bed, sheets shaken out and tucked in, pillow patted, bed springs, no speech, no music"
+ },
+ {
+  "name": "serve_crates",
+  "reach": 5.0,
+  "seconds": 3.0,
+  "loop": false,
+  "takes": 1,
+  "level": -26,
+  "prompt": "Stack of wooden crates being steadied by hand, wood creaking and sliding, small contents rattling, settling at the end, no speech, no music"
+ },
+ {
+  "name": "step_wood",
+  "reach": 5.0,
+  "seconds": 0.3,
+  "loop": false,
+  "takes": 4,
+  "level": -26,
+  "prompt": "Slow separate footsteps of a leather shoe on old wooden floorboards, one step at a time with silence between, soft heel knock, dry close recording, no music, no voices"
+ },
+ {
+  "name": "step_carpet",
+  "reach": 4.0,
+  "seconds": 0.3,
+  "loop": false,
+  "takes": 4,
+  "level": -30,
+  "prompt": "Slow separate footsteps of a leather shoe on thick carpet over wood, one step at a time with silence between, dull and soft, dry close recording, no music, no voices"
+ },
+ {
+  "name": "noise_whistle",
+  "reach": 16.0,
+  "seconds": 0.9,
+  "loop": false,
+  "takes": 2,
+  "level": -20,
+  "prompt": "Person whistling one short two-note call with the lips, slightly breathy, small wooden room, no melody, no music, no speech"
+ },
+ {
+  "name": "noise_knock",
+  "reach": 16.0,
+  "seconds": 0.6,
+  "loop": false,
+  "takes": 2,
+  "level": -18,
+  "prompt": "Fist knocking on a hollow wooden wall panel, two solid quick knocks, low and woody, dry close recording, no music, no voices"
+ },
+ {
+  "name": "noise_point",
+  "reach": 0,
+  "seconds": 0.3,
+  "loop": false,
+  "takes": 1,
+  "level": -30,
+  "prompt": "Tiny dry snap like a match breaking, very short, dry close recording, no music, no voices"
+ },
+ {
+  "name": "inspector_gong",
+  "reach": 0,
+  "seconds": 3.0,
+  "loop": false,
+  "takes": 1,
+  "level": -14,
+  "prompt": "Large deep orchestral gong struck once, low bloom with soft attack and long low decay, mostly low frequencies, no music, no voices"
+ },
+ {
+  "name": "inspector_step",
+  "reach": 0,
+  "seconds": 0.6,
+  "loop": false,
+  "takes": 4,
+  "level": -24,
+  "prompt": "Very heavy slow boot steps on wooden floorboards, one step at a time with silence between, deep thud and faint floor creak, dry close recording, no music, no voices"
+ },
+ {
+  "name": "inspector_lantern",
+  "reach": 0,
+  "seconds": 0.5,
+  "loop": false,
+  "takes": 1,
+  "level": -24,
+  "prompt": "Old metal hand lantern switched with a stiff click and small handle squeak, dry close recording, no music, no voices"
+ },
+ {
+  "name": "trial_open",
+  "reach": 0,
+  "seconds": 0.6,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Wooden gavel struck once on a wooden block, firm and dry, dry close recording, no music, no voices"
+ },
+ {
+  "name": "trial_vote",
+  "reach": 0,
+  "seconds": 0.8,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Small metal handbell shaken once, short warm ring, dry close recording, no music, no voices"
+ },
+ {
+  "name": "trial_vote_cast",
+  "reach": 0,
+  "seconds": 0.4,
+  "loop": false,
+  "takes": 1,
+  "level": -28,
+  "prompt": "Folded paper slip dropped into a wooden box, light tap, dry close recording, no music, no voices"
+ },
+ {
+  "name": "trial_stamp",
+  "reach": 0,
+  "seconds": 0.6,
+  "loop": false,
+  "takes": 1,
+  "level": -16,
+  "prompt": "Heavy rubber stamp slammed on paper over a wooden desk, deep punchy thud, dry close recording, no music, no voices"
+ },
+ {
+  "name": "trial_tie",
+  "reach": 0,
+  "seconds": 0.8,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Papers gathered and dropped back on a wooden desk, disappointed flat slap, dry close recording, no music, no voices"
+ },
+ {
+  "name": "replay_innocent",
+  "reach": 0,
+  "seconds": 0.8,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Light hand stamp on paper followed by one small clear bell note, relieved and gentle, dry close recording, no music, no voices"
+ },
+ {
+  "name": "replay_coins",
+  "reach": 0,
+  "seconds": 0.6,
+  "loop": false,
+  "takes": 3,
+  "level": -26,
+  "prompt": "A few old coins poured into a palm, short warm metallic jingle, dry close recording, no music, no voices"
+ },
+ {
+  "name": "voice_widow_not_mine",
+  "reach": 8.0,
+  "seconds": 1.0,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Nana Margaret: [dry nasal voice, indignant, quickly] Ozhvi KRELba!"
+ },
+ {
+  "name": "voice_widow_it_was",
+  "reach": 8.0,
+  "seconds": 1.2,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Nana Margaret: [haughty, accusing, quickly] Tva zhudri ozhMEK!"
+ },
+ {
+  "name": "voice_widow_saw_touching",
+  "reach": 8.0,
+  "seconds": 1.4,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Nana Margaret: [whispers, confiding, quickly] Olbri zhimli vretkosh."
+ },
+ {
+  "name": "voice_widow_look_hands",
+  "reach": 8.0,
+  "seconds": 1.4,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Nana Margaret: [loud, urgent] Ezhda! Glompidar!"
+ },
+ {
+  "name": "voice_widow_come_here",
+  "reach": 8.0,
+  "seconds": 1.0,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Nana Margaret: [low, coaxing] Zhelbi dleee?"
+ },
+ {
+  "name": "voice_widow_take_this",
+  "reach": 8.0,
+  "seconds": 1.0,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Nana Margaret: [breathless, pleading, quickly] Tvimza leshti!"
+ },
+ {
+  "name": "voice_widow_trust_me",
+  "reach": 8.0,
+  "seconds": 1.2,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Nana Margaret: [warmly, reassuring] Zholmo lorun."
+ },
+ {
+  "name": "voice_widow_look_out",
+  "reach": 8.0,
+  "seconds": 0.7,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Nana Margaret: [alarmed, sharp] OzhTVIK!"
+ },
+ {
+  "name": "voice_widow_trial_saw",
+  "reach": 0,
+  "seconds": 1.6,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Nana Margaret: [calm, dignified, quickly] Olbri vashmek dze klavra."
+ },
+ {
+  "name": "voice_widow_trial_hands",
+  "reach": 0,
+  "seconds": 1.6,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Nana Margaret: [triumphant, pointed, quickly] Vashmek tra glompiDAR!"
+ },
+ {
+  "name": "voice_widow_trial_served",
+  "reach": 0,
+  "seconds": 1.6,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Nana Margaret: [whining, defensive, quickly] Tvim orpa brodzonka."
+ },
+ {
+  "name": "voice_widow_shout",
+  "reach": 16.0,
+  "seconds": 1.0,
+  "loop": false,
+  "takes": 2,
+  "level": -14,
+  "prompt": "Nana Margaret: 1. [shouting, startled] Hezh-VREE! 2. [shouting, outraged] Izhbo-DRA!"
+ },
+ {
+  "name": "voice_salesman_not_mine",
+  "reach": 8.0,
+  "seconds": 1.0,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Gaspard: [bright oily voice, indignant, fast] Ozhvi KRELba!"
+ },
+ {
+  "name": "voice_salesman_it_was",
+  "reach": 8.0,
+  "seconds": 1.2,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Gaspard: [accusing, gleeful, fast] Tva zhudri ozhMEK!"
+ },
+ {
+  "name": "voice_salesman_saw_touching",
+  "reach": 8.0,
+  "seconds": 1.4,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Gaspard: [whispers, conspiratorial, fast] Olbri zhimli vretkosh."
+ },
+ {
+  "name": "voice_salesman_look_hands",
+  "reach": 8.0,
+  "seconds": 1.4,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Gaspard: [loud, urgent, fast] Ezhda! Glompidar!"
+ },
+ {
+  "name": "voice_salesman_come_here",
+  "reach": 8.0,
+  "seconds": 1.0,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Gaspard: [low, sly, coaxing] Zhelbi dleee?"
+ },
+ {
+  "name": "voice_salesman_take_this",
+  "reach": 8.0,
+  "seconds": 1.0,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Gaspard: [breathless, pleading, fast] Tvimza leshti!"
+ },
+ {
+  "name": "voice_salesman_trust_me",
+  "reach": 8.0,
+  "seconds": 1.2,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Gaspard: [smooth, warmly, reassuring] Zholmo lorun."
+ },
+ {
+  "name": "voice_salesman_look_out",
+  "reach": 8.0,
+  "seconds": 0.7,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Gaspard: [alarmed, sharp] OzhTVIK!"
+ },
+ {
+  "name": "voice_salesman_trial_saw",
+  "reach": 0,
+  "seconds": 1.6,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Gaspard: [matter of fact, fast] Olbri vashmek dze klavra."
+ },
+ {
+  "name": "voice_salesman_trial_hands",
+  "reach": 0,
+  "seconds": 1.6,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Gaspard: [triumphant, sly, fast] Vashmek tra glompiDAR!"
+ },
+ {
+  "name": "voice_salesman_trial_served",
+  "reach": 0,
+  "seconds": 1.6,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Gaspard: [whining, defensive, fast] Tvim orpa brodzonka."
+ },
+ {
+  "name": "voice_salesman_shout",
+  "reach": 16.0,
+  "seconds": 1.0,
+  "loop": false,
+  "takes": 2,
+  "level": -14,
+  "prompt": "Gaspard: 1. [shouting, startled] Hezh-VREE! 2. [shouting, outraged] Izhbo-DRA!"
+ },
+ {
+  "name": "voice_maestro_not_mine",
+  "reach": 8.0,
+  "seconds": 1.0,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Charlie: [deep old voice, theatrical, indignant] Ozhvi KRELba!"
+ },
+ {
+  "name": "voice_maestro_it_was",
+  "reach": 8.0,
+  "seconds": 1.2,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Charlie: [booming, accusing, quickly] Tva zhudri ozhMEK!"
+ },
+ {
+  "name": "voice_maestro_saw_touching",
+  "reach": 8.0,
+  "seconds": 1.4,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Charlie: [whispers, confiding, quickly] Olbri zhimli vretkosh."
+ },
+ {
+  "name": "voice_maestro_look_hands",
+  "reach": 8.0,
+  "seconds": 1.4,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Charlie: [loud, commanding] Ezhda! Glompidar!"
+ },
+ {
+  "name": "voice_maestro_come_here",
+  "reach": 8.0,
+  "seconds": 1.0,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Charlie: [deep, coaxing] Zhelbi dleee?"
+ },
+ {
+  "name": "voice_maestro_take_this",
+  "reach": 8.0,
+  "seconds": 1.0,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Charlie: [breathless, pleading, quickly] Tvimza leshti!"
+ },
+ {
+  "name": "voice_maestro_trust_me",
+  "reach": 8.0,
+  "seconds": 1.2,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Charlie: [deep, warmly, reassuring] Zholmo lorun."
+ },
+ {
+  "name": "voice_maestro_look_out",
+  "reach": 8.0,
+  "seconds": 0.7,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Charlie: [alarmed, sharp] OzhTVIK!"
+ },
+ {
+  "name": "voice_maestro_trial_saw",
+  "reach": 0,
+  "seconds": 1.6,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Charlie: [solemn, quickly] Olbri vashmek dze klavra."
+ },
+ {
+  "name": "voice_maestro_trial_hands",
+  "reach": 0,
+  "seconds": 1.6,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Charlie: [triumphant, dramatic, quickly] Vashmek tra glompiDAR!"
+ },
+ {
+  "name": "voice_maestro_trial_served",
+  "reach": 0,
+  "seconds": 1.6,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Charlie: [wounded, defensive, quickly] Tvim orpa brodzonka."
+ },
+ {
+  "name": "voice_maestro_shout",
+  "reach": 16.0,
+  "seconds": 1.0,
+  "loop": false,
+  "takes": 2,
+  "level": -14,
+  "prompt": "Charlie: 1. [shouting, startled] Hezh-VREE! 2. [shouting, outraged] Izhbo-DRA!"
+ },
+ {
+  "name": "voice_nurse_not_mine",
+  "reach": 8.0,
+  "seconds": 1.0,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Rika Sturm: [indignant, brisk, quickly] Ozhvi KRELba!"
+ },
+ {
+  "name": "voice_nurse_it_was",
+  "reach": 8.0,
+  "seconds": 1.2,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Rika Sturm: [firm, accusing, quickly] Tva zhudri ozhMEK!"
+ },
+ {
+  "name": "voice_nurse_saw_touching",
+  "reach": 8.0,
+  "seconds": 1.4,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Rika Sturm: [whispers, confiding, quickly] Olbri zhimli vretkosh."
+ },
+ {
+  "name": "voice_nurse_look_hands",
+  "reach": 8.0,
+  "seconds": 1.4,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Rika Sturm: [loud, urgent, quickly] Ezhda! Glompidar!"
+ },
+ {
+  "name": "voice_nurse_come_here",
+  "reach": 8.0,
+  "seconds": 1.0,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Rika Sturm: [low, coaxing] Zhelbi dleee?"
+ },
+ {
+  "name": "voice_nurse_take_this",
+  "reach": 8.0,
+  "seconds": 1.0,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Rika Sturm: [breathless, pleading, quickly] Tvimza leshti!"
+ },
+ {
+  "name": "voice_nurse_trust_me",
+  "reach": 8.0,
+  "seconds": 1.2,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Rika Sturm: [low, warmly, reassuring] Zholmo lorun."
+ },
+ {
+  "name": "voice_nurse_look_out",
+  "reach": 8.0,
+  "seconds": 0.7,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Rika Sturm: [alarmed, sharp] OzhTVIK!"
+ },
+ {
+  "name": "voice_nurse_trial_saw",
+  "reach": 0,
+  "seconds": 1.6,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Rika Sturm: [clinical, brisk, quickly] Olbri vashmek dze klavra."
+ },
+ {
+  "name": "voice_nurse_trial_hands",
+  "reach": 0,
+  "seconds": 1.6,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Rika Sturm: [triumphant, pointed, quickly] Vashmek tra glompiDAR!"
+ },
+ {
+  "name": "voice_nurse_trial_served",
+  "reach": 0,
+  "seconds": 1.6,
+  "loop": false,
+  "takes": 1,
+  "level": -20,
+  "prompt": "Rika Sturm: [annoyed, defensive, quickly] Tvim orpa brodzonka."
+ },
+ {
+  "name": "voice_nurse_shout",
+  "reach": 16.0,
+  "seconds": 1.0,
+  "loop": false,
+  "takes": 2,
+  "level": -14,
+  "prompt": "Rika Sturm: 1. [shouting, startled] Hezh-VREE! 2. [shouting, outraged] Izhbo-DRA!"
+ },
+ {
+  "name": "ui_move",
+  "reach": 0,
+  "seconds": 0.2,
+  "loop": false,
+  "takes": 1,
+  "level": -34,
+  "prompt": "Lid of a small wooden box closing once, soft short wooden knock, close-mic, dry"
+ },
+ {
+  "name": "ui_select",
+  "reach": 0,
+  "seconds": 0.3,
+  "loop": false,
+  "takes": 1,
+  "level": -28,
+  "prompt": "Small mechanical button press, soft satisfying click, dry close recording, no music, no voices"
+ },
+ {
+  "name": "ui_back",
+  "reach": 0,
+  "seconds": 0.3,
+  "loop": false,
+  "takes": 1,
+  "level": -30,
+  "prompt": "Lid of a small wooden box closing once, soft short wooden knock, close-mic, dry"
+ },
+ {
+  "name": "ui_error",
+  "reach": 0,
+  "seconds": 0.4,
+  "loop": false,
+  "takes": 1,
+  "level": -28,
+  "prompt": "One dull low knock of a knuckle on a hollow wooden box, soft, short, close-mic, dry"
+ },
+ {
+  "name": "ui_copied",
+  "reach": 0,
+  "seconds": 0.4,
+  "loop": false,
+  "takes": 1,
+  "level": -28,
+  "prompt": "Conductor's ticket punch clipping stiff paper once, crisp, dry close recording, no music, no voices"
+ },
+ {
+  "name": "ui_card",
+  "reach": 0,
+  "seconds": 0.5,
+  "loop": false,
+  "takes": 1,
+  "level": -28,
+  "prompt": "Stiff card turned over on a table, crisp paper flick, dry close recording, no music, no voices"
+ },
+ {
+  "name": "room_join",
+  "reach": 0,
+  "seconds": 0.8,
+  "loop": false,
+  "takes": 1,
+  "level": -26,
+  "prompt": "Carriage door opening with one small warm bell above it, welcoming, dry close recording, no music, no voices"
+ },
+ {
+  "name": "room_leave",
+  "reach": 0,
+  "seconds": 0.6,
+  "loop": false,
+  "takes": 1,
+  "level": -28,
+  "prompt": "Carriage door closing softly, single low wooden thud, dry close recording, no music, no voices"
+ },
+ {
+  "name": "weather_rain_loop",
+  "reach": 0,
+  "seconds": 20.0,
+  "loop": true,
+  "takes": 1,
+  "level": -42,
+  "prompt": "Steady rain on train window glass and roof heard from inside a carriage, soft, even and muffled, constant level, no thunder, no voices, no music"
+ },
+ {
+  "name": "weather_wind_loop",
+  "reach": 0,
+  "seconds": 20.0,
+  "loop": true,
+  "takes": 1,
+  "level": -42,
+  "prompt": "Soft cold wind around a moving carriage heard from inside, low and airy, slow gentle swells, no whistle, no voices, no music"
+ },
+ {
+  "name": "weather_thunder",
+  "reach": 0,
+  "seconds": 4.0,
+  "loop": false,
+  "takes": 2,
+  "level": -32,
+  "prompt": "Distant thunder rolling, low and soft, heard from inside through closed windows, no crack, no rain, no voices"
+ },
+ {
+  "name": "music_menu",
+  "reach": 0,
+  "seconds": 90.0,
+  "loop": true,
+  "takes": 1,
+  "level": -28,
+  "prompt": "A slow old-fashioned waltz in 3/4 time, oom-pah-pah: one plucked upright bass note on beat one, two short light accordion chords on beats two and three, in every bar. 92 bpm, D minor, 1930s Central European cafe trio at night. A low woody clarinet plays the sly, dry-humoured melody all the way through, with a muted trumpet answering now and then. Acoustic, close, small room, elegant, restrained, mischievous. The melody is present from the very first bar, the texture and loudness stay the same throughout, and the same sixteen-bar tune keeps coming back. No intro, no build, no ending, no fade out. Instrumental."
+ },
+ {
+  "name": "music_lobby",
+  "reach": 0,
+  "seconds": 60.0,
+  "loop": true,
+  "takes": 1,
+  "level": -36,
+  "prompt": "1930s chamber quintet playing a tiptoeing comic nocturne, 104 bpm in 4/4, G minor. Pizzicato violins and viola clearly in front play a sneaky plucked tune in the middle register, a soft clarinet plays short sly answering phrases every two bars, pizzicato cello and light upright bass underneath, very light brushed snare. Patient, mischievous, quiet and elegant, close acoustic recording in a small room, bass not loud. Violins and clarinet are heard from the very first bar and all the way through, the same eight-bar tune keeps coming back, texture and loudness stay the same. No intro, no build, no ending, no fade out. Instrumental."
+ },
+ {
+  "name": "music_trial",
+  "reach": 0,
+  "seconds": 45.0,
+  "loop": true,
+  "takes": 1,
+  "level": -42,
+  "prompt": "Instrumental suspense bed, steady 72 bpm in 4/4, strict tempo. Only very low acoustic instruments: a plucked upright bass playing a sparse two-note ticking pattern in its lowest octave, and a very soft low bass clarinet pulse underneath, with a faint soft brush tick far behind. 1930s chamber sound, dry, close, nocturnal, tense but restrained. Extremely sparse, low register only, no melody, nothing in the middle or high register, no strings, no piano, no drums hits. The same energy from the first bar to the last, no intro, no build, no ending, no fade out. No vocals."
+ },
+ {
+  "name": "music_end",
+  "reach": 0,
+  "seconds": 40.0,
+  "loop": false,
+  "takes": 1,
+  "level": -28,
+  "prompt": "Instrumental 1930s small dance band finale, steady 126 bpm, clarinet and muted trumpet trading a jaunty deadpan tune, accordion, pizzicato upright bass and brushed drums. Dry close acoustic recording in a small room, triumphant but tongue in cheek, elegant, never epic. Ends with a clear short cadence: two punchy final chords together and then silence, no fade out. No vocals, no modern sounds."
+ }
+]

@@ -1,0 +1,62 @@
+{
+  "pausa.title": {
+    "en": "Pause",
+    "pt-PT": "Pausa",
+    "pt-BR": "Pausa"
+  },
+  "pausa.goes_on": {
+    "en": "The train goes on without you",
+    "pt-PT": "O comboio segue sem ti",
+    "pt-BR": "O trem segue sem você"
+  },
+  "pausa.go_on": {
+    "en": "Back to the train",
+    "pt-PT": "Voltar ao comboio",
+    "pt-BR": "Voltar ao trem"
+  },
+  "pausa.people": {
+    "en": "Players",
+    "pt-PT": "Jogadores",
+    "pt-BR": "Jogadores"
+  },
+  "pausa.nobody": {
+    "en": "Nobody else is here",
+    "pt-PT": "Não está cá mais ninguém",
+    "pt-BR": "Não há mais ninguém aqui"
+  },
+  "pausa.leave_sure": {
+    "en": "Leave the match? The others go on without you.",
+    "pt-PT": "Sair da partida? Os outros continuam sem ti.",
+    "pt-BR": "Sair da partida? Os outros continuam sem você."
+  },
+  "pausa.leave": {
+    "en": "Leave the match",
+    "pt-PT": "Sair da partida",
+    "pt-BR": "Sair da partida"
+  },
+  "pausa.coins": {
+    "en": "Coins so far: {list}",
+    "pt-PT": "Moedas até aqui: {list}",
+    "pt-BR": "Moedas até aqui: {list}"
+  },
+  "pausa.stopped": {
+    "en": "The game is stopped",
+    "pt-PT": "O jogo está parado",
+    "pt-BR": "O jogo está parado"
+  },
+  "pausa.leave_alone": {
+    "en": "Leave the match? It ends here.",
+    "pt-PT": "Sair da partida? Acaba aqui.",
+    "pt-BR": "Sair da partida? Ela acaba aqui."
+  },
+  "pausa.joined": {
+    "en": "A station is under way. You play from the next one.",
+    "pt-PT": "Há uma estação a decorrer. Jogas a partir da próxima.",
+    "pt-BR": "Tem uma estação em andamento. Você joga a partir da próxima."
+  },
+  "pausa.joined_last": {
+    "en": "The last station is under way. The next match is yours.",
+    "pt-PT": "A última estação está a decorrer. Jogas na próxima partida.",
+    "pt-BR": "A última estação está em andamento. Você joga na próxima partida."
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "NotMyBag.MicTest",
+  "rootNamespace": "NotMyBag.MicTest",
+  "references": ["NotMyBag.Voice"]
+}

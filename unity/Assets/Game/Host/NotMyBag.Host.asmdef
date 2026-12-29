@@ -1,0 +1,5 @@
+{
+  "name": "NotMyBag.Host",
+  "rootNamespace": "NotMyBag.Host",
+  "references": ["NotMyBag.Rules", "NotMyBag.Client", "NotMyBag.Match", "NotMyBag.Net", "MetaVoiceChat", "FishNet.Runtime", "GameKit.Dependencies"]
+}

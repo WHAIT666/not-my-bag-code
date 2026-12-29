@@ -1,0 +1,1108 @@
+[
+{
+"room": "Um",
+"model": "service_curtain",
+"box": [
+0.233,
+2.0,
+1.033,
+2.12,
+0.75,
+1.95
+],
+"cls": "parede",
+"note": "cortinado do passageiro, com a mao e a campainha"
+},
+{
+"room": "Um",
+"model": "service_hatch",
+"box": [
+2.783,
+2.0,
+3.283,
+2.08,
+1.15,
+1.65
+],
+"cls": "parede",
+"note": "janelinha opaca que bate com o vento"
+},
+{
+"room": "Dois",
+"model": "service_curtain",
+"box": [
+3.9,
+2.0,
+4.7,
+2.12,
+0.75,
+1.95
+],
+"cls": "parede",
+"note": "cortinado do passageiro, com a mao e a campainha"
+},
+{
+"room": "Dois",
+"model": "service_hatch",
+"box": [
+6.45,
+2.0,
+6.95,
+2.08,
+1.15,
+1.65
+],
+"cls": "parede",
+"note": "janelinha opaca que bate com o vento"
+},
+{
+"room": "Tres",
+"model": "service_curtain",
+"box": [
+7.567,
+2.0,
+8.367,
+2.12,
+0.75,
+1.95
+],
+"cls": "parede",
+"note": "cortinado do passageiro, com a mao e a campainha"
+},
+{
+"room": "Tres",
+"model": "service_hatch",
+"box": [
+10.117,
+2.0,
+10.617,
+2.08,
+1.15,
+1.65
+],
+"cls": "parede",
+"note": "janelinha opaca que bate com o vento"
+},
+{
+"room": "Bagagens",
+"model": "service_curtain",
+"box": [
+19.243,
+2.0,
+20.043,
+2.12,
+0.75,
+1.95
+],
+"cls": "parede",
+"note": "cortinado do passageiro, com a mao e a campainha"
+},
+{
+"room": "Bagagens",
+"model": "service_hatch",
+"box": [
+21.793,
+2.0,
+22.293,
+2.08,
+1.15,
+1.65
+],
+"cls": "parede",
+"note": "janelinha opaca que bate com o vento"
+},
+{
+"room": "Correio",
+"model": "service_curtain",
+"box": [
+25.25,
+2.0,
+26.05,
+2.12,
+0.75,
+1.95
+],
+"cls": "parede",
+"note": "cortinado do passageiro, com a mao e a campainha"
+},
+{
+"room": "Correio",
+"model": "service_hatch",
+"box": [
+27.8,
+2.0,
+28.3,
+2.08,
+1.15,
+1.65
+],
+"cls": "parede",
+"note": "janelinha opaca que bate com o vento"
+},
+{
+"room": "Beliches",
+"model": "service_curtain",
+"box": [
+30.75,
+2.0,
+31.55,
+2.12,
+0.75,
+1.95
+],
+"cls": "parede",
+"note": "cortinado do passageiro, com a mao e a campainha"
+},
+{
+"room": "Beliches",
+"model": "service_hatch",
+"box": [
+33.3,
+2.0,
+33.8,
+2.08,
+1.15,
+1.65
+],
+"cls": "parede",
+"note": "janelinha opaca que bate com o vento"
+},
+{
+"room": "Um",
+"model": "berth_upper",
+"box": [
+0,
+2.6,
+0.75,
+4.5,
+1.9,
+2.3
+],
+"cls": "teto",
+"note": "beliche de cabina, rebatido no alto, com cortina"
+},
+{
+"room": "Um",
+"model": "berth_ladder",
+"box": [
+0,
+4.5,
+0.08,
+4.9,
+0,
+1.9
+],
+"cls": "parede",
+"note": "escada encostada"
+},
+{
+"room": "Um",
+"model": "sofa_cabin",
+"box": [
+0,
+2.9,
+0.55,
+3.95,
+0,
+0.95
+],
+"cls": "movel",
+"note": "banco de veludo; chapeu esquecido em cima"
+},
+{
+"room": "Um",
+"model": "portrait",
+"box": [
+0,
+3.1,
+0.04,
+3.75,
+1.25,
+1.85
+],
+"cls": "parede",
+"note": "retrato"
+},
+{
+"room": "Um",
+"model": "console_small",
+"box": [
+1.533,
+5.22,
+2.133,
+5.6,
+0,
+0.7
+],
+"cls": "movel",
+"note": "consola debaixo da janela, entre as malas"
+},
+{
+"room": "Um",
+"model": "linen_trunk",
+"box": [
+1.533,
+3.2,
+2.133,
+3.55,
+0,
+0.4
+],
+"cls": "alvo",
+"note": "trabalho a dois: lencol"
+},
+{
+"room": "Dois",
+"model": "card_table",
+"box": [
+5.2,
+4.9,
+5.8,
+5.5,
+0,
+0.72
+],
+"cls": "movel",
+"note": "cartas a meio de um jogo, cinzeiro"
+},
+{
+"room": "Dois",
+"model": "stool_cabin",
+"box": [
+4.8,
+5.02,
+5.18,
+5.4,
+0,
+0.45
+],
+"cls": "movel",
+"note": "banco sem costas"
+},
+{
+"room": "Dois",
+"model": "stool_cabin",
+"box": [
+5.82,
+5.02,
+6.2,
+5.4,
+0,
+0.45
+],
+"cls": "movel",
+"note": ""
+},
+{
+"room": "Dois",
+"model": "coat_hooks",
+"box": [
+3.667,
+2.45,
+3.787,
+3.05,
+1.5,
+1.8
+],
+"cls": "parede",
+"note": "cabide com casaco"
+},
+{
+"room": "Dois",
+"model": "linen_trunk",
+"box": [
+5.2,
+3.2,
+5.8,
+3.55,
+0,
+0.4
+],
+"cls": "alvo",
+"note": ""
+},
+{
+"room": "Tres",
+"model": "washstand",
+"box": [
+8.867,
+5.15,
+9.467,
+5.6,
+0,
+0.85
+],
+"cls": "movel",
+"note": "lavatorio"
+},
+{
+"room": "Tres",
+"model": "mirror_dull",
+"box": [
+8.917,
+5.52,
+9.417,
+5.6,
+0.95,
+1.6
+],
+"cls": "parede",
+"note": "espelho baco, preso ao lavatorio, a frente da janela"
+},
+{
+"room": "Tres",
+"model": "towel_rail",
+"box": [
+10.9,
+4.6,
+11.0,
+5.0,
+0.9,
+1.05
+],
+"cls": "parede",
+"note": ""
+},
+{
+"room": "Tres",
+"model": "linen_trunk",
+"box": [
+8.867,
+3.2,
+9.467,
+3.55,
+0,
+0.4
+],
+"cls": "alvo",
+"note": ""
+},
+{
+"room": "Restaurante",
+"model": "trial_table",
+"box": [
+11.9,
+3.9,
+17.58,
+4.4,
+0,
+0.76
+],
+"cls": "alvo",
+"note": "mesa comprida do julgamento, 5,68 m"
+},
+{
+"room": "Restaurante",
+"model": "trial_bench",
+"box": [
+11.9,
+4.45,
+17.58,
+4.85,
+0,
+0.45
+],
+"cls": "alvo",
+"note": "banco corrido, sem costas"
+},
+{
+"room": "Restaurante",
+"model": "counter",
+"box": [
+16.0,
+2.0,
+18.0,
+2.68,
+0,
+0.9
+],
+"cls": "alvo",
+"note": "balcao dos tabuleiros: panela e tres tabuleiros atravessados"
+},
+{
+"room": "Restaurante",
+"model": "soup_tureen",
+"box": [
+16.04,
+2.12,
+16.4,
+2.48,
+0.9,
+1.1
+],
+"cls": "alvo",
+"note": "panela da sopa, em cima do balcao"
+},
+{
+"room": "Restaurante",
+"model": "sideboard",
+"box": [
+11.4,
+2.0,
+13.0,
+2.5,
+0,
+0.9
+],
+"cls": "movel",
+"note": "aparador com pratos"
+},
+{
+"room": "Bagagens",
+"model": "net_rack",
+"box": [
+18.764,
+5.15,
+20.564,
+5.6,
+2.25,
+2.7
+],
+"cls": "teto",
+"note": "rede de bagagem com malas, por cima da janela"
+},
+{
+"room": "Bagagens",
+"model": "net_rack",
+"box": [
+21.121,
+5.15,
+22.921,
+5.6,
+2.25,
+2.7
+],
+"cls": "teto",
+"note": "rede de bagagem com malas, por cima da janela"
+},
+{
+"room": "Bagagens",
+"model": "trunk_stack",
+"box": [
+20.243,
+5.1,
+21.443,
+5.6,
+0,
+1.05
+],
+"cls": "movel",
+"note": "baus com etiquetas, entre as malas"
+},
+{
+"room": "Bagagens",
+"model": "birdcage",
+"box": [
+20.643,
+5.15,
+21.043,
+5.55,
+1.05,
+1.6
+],
+"cls": "movel",
+"note": "gaiola vazia, em cima dos baus"
+},
+{
+"room": "Bagagens",
+"model": "trunk_pair",
+"box": [
+18.536,
+2.0,
+19.136,
+2.6,
+0,
+0.8
+],
+"cls": "movel",
+"note": ""
+},
+{
+"room": "Bagagens",
+"model": "trunk_pair",
+"box": [
+22.6,
+4.9,
+23.15,
+5.55,
+0,
+0.8
+],
+"cls": "movel",
+"note": ""
+},
+{
+"room": "Bagagens",
+"model": "hand_truck",
+"box": [
+22.6,
+2.0,
+23.15,
+2.55,
+0,
+1.1
+],
+"cls": "movel",
+"note": "carrinho de mao, encostado"
+},
+{
+"room": "Bagagens",
+"model": "crate_two",
+"box": [
+20.493,
+4.05,
+21.193,
+4.5,
+0,
+0.45
+],
+"cls": "alvo",
+"note": "trabalho a dois: caixa"
+},
+{
+"room": "Correio",
+"model": "pigeonholes",
+"box": [
+25.55,
+5.3,
+26.95,
+5.6,
+0,
+2.1
+],
+"cls": "movel",
+"note": "cacifos de cartas, entre as duas malas"
+},
+{
+"room": "Correio",
+"model": "sorting_table",
+"box": [
+23.45,
+4.95,
+24.65,
+5.55,
+0,
+0.78
+],
+"cls": "movel",
+"note": "mesa com carimbos e almofada de tinta"
+},
+{
+"room": "Correio",
+"model": "mail_sacks",
+"box": [
+28.6,
+4.9,
+29.2,
+5.5,
+0,
+0.75
+],
+"cls": "movel",
+"note": ""
+},
+{
+"room": "Correio",
+"model": "mail_sacks",
+"box": [
+23.3,
+2.0,
+23.9,
+2.6,
+0,
+0.75
+],
+"cls": "movel",
+"note": ""
+},
+{
+"room": "Correio",
+"model": "parcel_scale",
+"box": [
+28.6,
+2.0,
+29.2,
+2.5,
+0,
+0.9
+],
+"cls": "movel",
+"note": "balanca de encomendas"
+},
+{
+"room": "Correio",
+"model": "crate_two",
+"box": [
+25.9,
+4.05,
+26.6,
+4.5,
+0,
+0.45
+],
+"cls": "alvo",
+"note": ""
+},
+{
+"room": "Beliches",
+"model": "bunk_wall",
+"box": [
+34.6,
+2.05,
+35.4,
+5.55,
+0,
+2.35
+],
+"cls": "movel",
+"note": "tres beliches com cortinas na parede do fundo: dois em baixo, um em cima"
+},
+{
+"room": "Beliches",
+"model": "linen_trunk",
+"box": [
+32.05,
+3.2,
+32.65,
+3.55,
+0,
+0.4
+],
+"cls": "alvo",
+"note": "trabalho a dois: lencol"
+},
+{
+"room": "Beliches",
+"model": "boots",
+"box": [
+34.3,
+3.0,
+34.55,
+3.3,
+0,
+0.28
+],
+"cls": "movel",
+"note": "botas no chao"
+},
+{
+"room": "Beliches",
+"model": "nightstand",
+"box": [
+32.05,
+5.2,
+32.65,
+5.6,
+0,
+0.7
+],
+"cls": "movel",
+"note": ""
+},
+{
+"room": "Beliches",
+"model": "coat_hooks",
+"box": [
+29.3,
+2.45,
+29.42,
+3.05,
+1.5,
+1.8
+],
+"cls": "parede",
+"note": ""
+},
+{
+"room": "Corredor da frente",
+"model": "runner_carpet_2m",
+"box": [
+0.0,
+0.45,
+11.0,
+1.55,
+0,
+0.012
+],
+"cls": "chao",
+"note": "passadeira"
+},
+{
+"room": "Corredor da frente",
+"model": "handrail_2m",
+"box": [
+0.0,
+0,
+11.0,
+0.09,
+0.84,
+0.9
+],
+"cls": "parede",
+"note": "corrimao de latao, debaixo das janelas"
+},
+{
+"room": "Corredor do meio",
+"model": "runner_carpet_2m",
+"box": [
+12.2,
+0.45,
+23.2,
+1.55,
+0,
+0.012
+],
+"cls": "chao",
+"note": "passadeira"
+},
+{
+"room": "Corredor do meio",
+"model": "handrail_2m",
+"box": [
+12.2,
+0,
+23.2,
+0.09,
+0.84,
+0.9
+],
+"cls": "parede",
+"note": "corrimao de latao, debaixo das janelas"
+},
+{
+"room": "Corredor de tras",
+"model": "runner_carpet_2m",
+"box": [
+24.4,
+0.45,
+35.4,
+1.55,
+0,
+0.012
+],
+"cls": "chao",
+"note": "passadeira"
+},
+{
+"room": "Corredor de tras",
+"model": "handrail_2m",
+"box": [
+24.4,
+0,
+35.4,
+0.09,
+0.84,
+0.9
+],
+"cls": "parede",
+"note": "corrimao de latao, debaixo das janelas"
+},
+{
+"room": "Corredor da frente",
+"model": "clock_stopped",
+"box": [
+0,
+0.8,
+0.1,
+1.2,
+1.6,
+2.0
+],
+"cls": "parede",
+"note": "relogio parado, na parede do topo"
+},
+{
+"room": "Corredor de tras",
+"model": "notice_board",
+"box": [
+35.35,
+0.6,
+35.4,
+1.4,
+1.2,
+1.9
+],
+"cls": "parede",
+"note": "avisos da companhia"
+},
+{
+"room": "Corredor da frente",
+"model": "room_plaque",
+"box": [
+2.383,
+1.6,
+2.413,
+2.0,
+2.2,
+2.62
+],
+"cls": "teto",
+"note": "placa de Um, em bandeira, com numero e forma"
+},
+{
+"room": "Corredor da frente",
+"model": "door_transom",
+"box": [
+1.383,
+1.95,
+2.283,
+2.05,
+2.05,
+2.45
+],
+"cls": "teto",
+"note": "vidro fosco por cima da porta: mostra o candeeiro da sala a tremer"
+},
+{
+"room": "Corredor da frente",
+"model": "bell_light",
+"box": [
+1.213,
+1.88,
+1.333,
+2.0,
+2.05,
+2.25
+],
+"cls": "teto",
+"note": "luz da campainha de Um"
+},
+{
+"room": "Corredor da frente",
+"model": "room_plaque",
+"box": [
+6.05,
+1.6,
+6.08,
+2.0,
+2.2,
+2.62
+],
+"cls": "teto",
+"note": "placa de Dois, em bandeira, com numero e forma"
+},
+{
+"room": "Corredor da frente",
+"model": "door_transom",
+"box": [
+5.05,
+1.95,
+5.95,
+2.05,
+2.05,
+2.45
+],
+"cls": "teto",
+"note": "vidro fosco por cima da porta: mostra o candeeiro da sala a tremer"
+},
+{
+"room": "Corredor da frente",
+"model": "bell_light",
+"box": [
+4.88,
+1.88,
+5.0,
+2.0,
+2.05,
+2.25
+],
+"cls": "teto",
+"note": "luz da campainha de Dois"
+},
+{
+"room": "Corredor da frente",
+"model": "room_plaque",
+"box": [
+9.717,
+1.6,
+9.747,
+2.0,
+2.2,
+2.62
+],
+"cls": "teto",
+"note": "placa de Tres, em bandeira, com numero e forma"
+},
+{
+"room": "Corredor da frente",
+"model": "door_transom",
+"box": [
+8.717,
+1.95,
+9.617,
+2.05,
+2.05,
+2.45
+],
+"cls": "teto",
+"note": "vidro fosco por cima da porta: mostra o candeeiro da sala a tremer"
+},
+{
+"room": "Corredor da frente",
+"model": "bell_light",
+"box": [
+8.547,
+1.88,
+8.667,
+2.0,
+2.05,
+2.25
+],
+"cls": "teto",
+"note": "luz da campainha de Tres"
+},
+{
+"room": "Corredor do meio",
+"model": "room_plaque",
+"box": [
+15.893,
+1.6,
+15.923,
+2.0,
+2.2,
+2.62
+],
+"cls": "teto",
+"note": "placa de Restaurante, em bandeira, com numero e forma"
+},
+{
+"room": "Corredor do meio",
+"model": "door_transom",
+"box": [
+14.893,
+1.95,
+15.793,
+2.05,
+2.05,
+2.45
+],
+"cls": "teto",
+"note": "vidro fosco por cima da porta: mostra o candeeiro da sala a tremer"
+},
+{
+"room": "Corredor do meio",
+"model": "room_plaque",
+"box": [
+21.393,
+1.6,
+21.423,
+2.0,
+2.2,
+2.62
+],
+"cls": "teto",
+"note": "placa de Bagagens, em bandeira, com numero e forma"
+},
+{
+"room": "Corredor do meio",
+"model": "door_transom",
+"box": [
+20.393,
+1.95,
+21.293,
+2.05,
+2.05,
+2.45
+],
+"cls": "teto",
+"note": "vidro fosco por cima da porta: mostra o candeeiro da sala a tremer"
+},
+{
+"room": "Corredor do meio",
+"model": "bell_light",
+"box": [
+20.223,
+1.88,
+20.343,
+2.0,
+2.05,
+2.25
+],
+"cls": "teto",
+"note": "luz da campainha de Bagagens"
+},
+{
+"room": "Corredor de tras",
+"model": "room_plaque",
+"box": [
+27.4,
+1.6,
+27.43,
+2.0,
+2.2,
+2.62
+],
+"cls": "teto",
+"note": "placa de Correio, em bandeira, com numero e forma"
+},
+{
+"room": "Corredor de tras",
+"model": "door_transom",
+"box": [
+26.4,
+1.95,
+27.3,
+2.05,
+2.05,
+2.45
+],
+"cls": "teto",
+"note": "vidro fosco por cima da porta: mostra o candeeiro da sala a tremer"
+},
+{
+"room": "Corredor de tras",
+"model": "bell_light",
+"box": [
+26.23,
+1.88,
+26.35,
+2.0,
+2.05,
+2.25
+],
+"cls": "teto",
+"note": "luz da campainha de Correio"
+},
+{
+"room": "Corredor de tras",
+"model": "room_plaque",
+"box": [
+32.9,
+1.6,
+32.93,
+2.0,
+2.2,
+2.62
+],
+"cls": "teto",
+"note": "placa de Beliches, em bandeira, com numero e forma"
+},
+{
+"room": "Corredor de tras",
+"model": "door_transom",
+"box": [
+31.9,
+1.95,
+32.8,
+2.05,
+2.05,
+2.45
+],
+"cls": "teto",
+"note": "vidro fosco por cima da porta: mostra o candeeiro da sala a tremer"
+},
+{
+"room": "Corredor de tras",
+"model": "bell_light",
+"box": [
+31.73,
+1.88,
+31.85,
+2.0,
+2.05,
+2.25
+],
+"cls": "teto",
+"note": "luz da campainha de Beliches"
+}
+]

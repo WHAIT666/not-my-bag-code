@@ -1,0 +1,5 @@
+{
+  "name": "NotMyBag.Steam",
+  "rootNamespace": "NotMyBag.Steam",
+  "references": ["NotMyBag.Text", "com.rlabrecque.steamworks.net"]
+}

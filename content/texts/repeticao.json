@@ -1,0 +1,92 @@
+{
+  "repeticao.title": {
+    "en": "The truth",
+    "pt-PT": "A verdade",
+    "pt-BR": "A verdade"
+  },
+  "repeticao.end_taken": {
+    "en": "Kept by the inspector, without a trial",
+    "pt-PT": "Ficou com o fiscal, sem julgamento",
+    "pt-BR": "Ficou com o fiscal, sem julgamento"
+  },
+  "repeticao.end_escaped": {
+    "en": "It got past the inspector",
+    "pt-PT": "Escapou ao fiscal",
+    "pt-BR": "Escapou do fiscal"
+  },
+  "repeticao.of": {
+    "en": "{person}",
+    "pt-PT": "de {person}",
+    "pt-BR": "de {person}"
+  },
+  "repeticao.of_mine": {
+    "en": "your item",
+    "pt-PT": "o teu objeto",
+    "pt-BR": "o seu objeto"
+  },
+  "repeticao.caught": {
+    "en": "caught",
+    "pt-PT": "acertaram",
+    "pt-BR": "acertaram"
+  },
+  "repeticao.escaped": {
+    "en": "escaped",
+    "pt-PT": "escapou",
+    "pt-BR": "escapou"
+  },
+  "repeticao.taken": {
+    "en": "seized",
+    "pt-PT": "apreensão",
+    "pt-BR": "apreensão"
+  },
+  "repeticao.innocent": {
+    "en": "wrong person",
+    "pt-PT": "erraram",
+    "pt-BR": "erraram"
+  },
+  "repeticao.stamp": {
+    "en": "INNOCENT",
+    "pt-PT": "INOCENTE",
+    "pt-BR": "INOCENTE"
+  },
+  "repeticao.untouched": {
+    "en": "Nobody touched it",
+    "pt-PT": "Ninguém lhe tocou",
+    "pt-BR": "Ninguém tocou nele"
+  },
+  "repeticao.handed": {
+    "en": "handed to",
+    "pt-PT": "entregue a",
+    "pt-BR": "entregue a"
+  },
+  "repeticao.stayed": {
+    "en": "kept it",
+    "pt-PT": "ficou com o objeto",
+    "pt-BR": "ficou com o objeto"
+  },
+  "repeticao.not_counted": {
+    "en": "owner",
+    "pt-PT": "dono",
+    "pt-BR": "dono"
+  },
+  "repeticao.next": {
+    "en": "Next: {item}",
+    "pt-PT": "A seguir: {item}",
+    "pt-BR": "A seguir: {item}"
+  },
+  "repeticao.next_station": {
+    "en": "Next: the coins, and another station",
+    "pt-PT": "A seguir: as moedas e outra estação",
+    "pt-BR": "A seguir: as moedas e outra estação"
+  },
+  "repeticao.next_end": {
+    "en": "Next: the end of the match",
+    "pt-PT": "A seguir: o fim da partida",
+    "pt-BR": "A seguir: o fim da partida"
+  },
+  "repeticao.not_convicted": {
+    "en": "no verdict",
+    "pt-PT": "sem culpado",
+    "pt-BR": "sem culpado"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "roda.not_mine": {
+    "en": "It is not mine!",
+    "pt-PT": "Não é minha!",
+    "pt-BR": "Não é minha!"
+  },
+  "roda.it_was": {
+    "en": "It was {person}!",
+    "pt-PT": "Foi {person}!",
+    "pt-BR": "Foi {person}!"
+  },
+  "roda.saw_touching": {
+    "en": "I saw {person} touching it",
+    "pt-PT": "Vi {person} a mexer",
+    "pt-BR": "Vi {person} mexendo"
+  },
+  "roda.look_hands": {
+    "en": "Look at {person}'s hands!",
+    "pt-PT": "Olhem as mãos de {person}!",
+    "pt-BR": "Olhem as mãos de {person}!"
+  },
+  "roda.come_here": {
+    "en": "Come here",
+    "pt-PT": "Anda cá",
+    "pt-BR": "Vem cá"
+  },
+  "roda.take_this": {
+    "en": "Take this for me",
+    "pt-PT": "Leva-me isto",
+    "pt-BR": "Leva isto pra mim"
+  },
+  "roda.trust_me": {
+    "en": "Trust me",
+    "pt-PT": "Confia em mim",
+    "pt-BR": "Confia em mim"
+  },
+  "roda.careful": {
+    "en": "Look out!",
+    "pt-PT": "Cuidado!",
+    "pt-BR": "Cuidado!"
+  },
+  "roda.saw_in_room": {
+    "en": "I saw {person} {place}",
+    "pt-PT": "Vi {person} {place}",
+    "pt-BR": "Vi {person} {place}"
+  },
+  "roda.dirty_hands": {
+    "en": "{person} has dirty hands",
+    "pt-PT": "{person} tem as mãos sujas",
+    "pt-BR": "{person} está com as mãos sujas"
+  },
+  "roda.was_serving": {
+    "en": "I was serving {place}",
+    "pt-PT": "Fui servir {place}",
+    "pt-BR": "Fui servir {place}"
+  },
+  "roda.caption": {
+    "en": "{person}: {phrase}",
+    "pt-PT": "{person}: {phrase}",
+    "pt-BR": "{person}: {phrase}"
+  }
+}

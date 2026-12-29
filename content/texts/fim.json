@@ -1,0 +1,77 @@
+{
+  "fim.victory": {
+    "en": "{person} wins",
+    "pt-PT": "{person} ganhou",
+    "pt-BR": "{person} venceu"
+  },
+  "fim.tie": {
+    "en": "A tie: {people}",
+    "pt-PT": "Empate: {people}",
+    "pt-BR": "Empate: {people}"
+  },
+  "fim.tie_many": {
+    "en": "A tie between {people} people",
+    "pt-PT": "Empate entre {people} pessoas",
+    "pt-BR": "Empate entre {people} pessoas"
+  },
+  "fim.most_coins": {
+    "en": "Most coins",
+    "pt-PT": "Mais moedas",
+    "pt-BR": "Mais moedas"
+  },
+  "fim.best_lie": {
+    "en": "Best lie",
+    "pt-PT": "Melhor mentira",
+    "pt-BR": "Melhor mentira"
+  },
+  "fim.victim": {
+    "en": "Victim of the night",
+    "pt-PT": "Vítima da noite",
+    "pt-BR": "Vítima da noite"
+  },
+  "fim.nobody": {
+    "en": "Nobody",
+    "pt-PT": "Ninguém",
+    "pt-BR": "Ninguém"
+  },
+  "fim.again": {
+    "en": "Play again",
+    "pt-PT": "Outra vez",
+    "pt-BR": "De novo"
+  },
+  "fim.wait": {
+    "en": "Waiting for {person}",
+    "pt-PT": "À espera de {person}",
+    "pt-BR": "Esperando {person}"
+  },
+  "fim.back": {
+    "en": "Back to the room",
+    "pt-PT": "Voltar à sala",
+    "pt-BR": "Voltar à sala"
+  },
+  "fim.back_menu": {
+    "en": "Back to the menu",
+    "pt-PT": "Voltar ao menu",
+    "pt-BR": "Voltar ao menu"
+  },
+  "fim.leave_sure": {
+    "en": "Leave the room? The others can play again without you.",
+    "pt-PT": "Sair da sala? Os outros podem jogar outra vez sem ti.",
+    "pt-BR": "Sair da sala? Os outros podem jogar de novo sem você."
+  },
+  "fim.victory_mine": {
+    "en": "You win!",
+    "pt-PT": "Ganhaste!",
+    "pt-BR": "Você venceu!"
+  },
+  "fim.left": {
+    "en": "left",
+    "pt-PT": "saiu",
+    "pt-BR": "saiu"
+  },
+  "fim.last_station": {
+    "en": "Last station: {parts}",
+    "pt-PT": "Última estação: {parts}",
+    "pt-BR": "Última estação: {parts}"
+  }
+}

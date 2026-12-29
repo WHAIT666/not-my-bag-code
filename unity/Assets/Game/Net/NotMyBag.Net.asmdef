@@ -1,0 +1,5 @@
+{
+  "name": "NotMyBag.Net",
+  "rootNamespace": "NotMyBag.Net",
+  "references": ["NotMyBag.Rules", "FishNet.Runtime", "FishySteamworks", "GameKit.Dependencies"]
+}

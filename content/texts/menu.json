@@ -1,0 +1,117 @@
+{
+  "menu.friends": {
+    "en": "Play with friends",
+    "pt-PT": "Jogar com amigos",
+    "pt-BR": "Jogar com amigos"
+  },
+  "menu.welcome": {
+    "en": "Welcome aboard",
+    "pt-PT": "Bem-vindo a bordo",
+    "pt-BR": "Boas-vindas a bordo"
+  },
+  "menu.language": {
+    "en": "Language",
+    "pt-PT": "Língua",
+    "pt-BR": "Idioma"
+  },
+  "menu.my_microphone": {
+    "en": "Microphone",
+    "pt-PT": "Microfone",
+    "pt-BR": "Microfone"
+  },
+  "menu.no_microphone": {
+    "en": "I have none",
+    "pt-PT": "Não tenho",
+    "pt-BR": "Não tenho"
+  },
+  "menu.say_something": {
+    "en": "Say something",
+    "pt-PT": "Diz qualquer coisa",
+    "pt-BR": "Diga alguma coisa"
+  },
+  "menu.text_size": {
+    "en": "Text size",
+    "pt-PT": "Tamanho do texto",
+    "pt-BR": "Tamanho do texto"
+  },
+  "menu.text_normal": {
+    "en": "Normal",
+    "pt-PT": "Normal",
+    "pt-BR": "Normal"
+  },
+  "menu.text_large": {
+    "en": "Large",
+    "pt-PT": "Grande",
+    "pt-BR": "Grande"
+  },
+  "menu.text_huge": {
+    "en": "Huge",
+    "pt-PT": "Enorme",
+    "pt-BR": "Enorme"
+  },
+  "menu.solo_note": {
+    "en": "This version is for one player. The other passengers belong to the game, and only know what they saw. It does not use your microphone.",
+    "pt-PT": "Esta versão é para uma pessoa. Os outros passageiros são do jogo, e só sabem o que viram. Não usa o teu microfone.",
+    "pt-BR": "Esta versão é para uma pessoa. Os outros passageiros são do jogo, e só sabem o que viram. Ela não usa o seu microfone."
+  },
+  "menu.voice_note": {
+    "en": "People talk to each other in this game, and the others hear your microphone. Headphones are best. Without a microphone you play with ready-made phrases.",
+    "pt-PT": "Neste jogo as pessoas falam umas com as outras, e os outros ouvem o teu microfone. Com auscultadores é melhor. Sem microfone, jogas com frases prontas.",
+    "pt-BR": "Neste jogo as pessoas conversam, e os outros ouvem o seu microfone. Com fones é melhor. Sem microfone, você joga com frases prontas."
+  },
+  "menu.go_on": {
+    "en": "Continue",
+    "pt-PT": "Continuar",
+    "pt-BR": "Continuar"
+  },
+  "menu.train": {
+    "en": "Practice",
+    "pt-PT": "Treinar",
+    "pt-BR": "Treinar"
+  },
+  "menu.quit": {
+    "en": "Quit",
+    "pt-PT": "Sair",
+    "pt-BR": "Sair"
+  },
+  "menu.invited": {
+    "en": "Invitation from {person}",
+    "pt-PT": "Convite de {person}",
+    "pt-BR": "Convite de {person}"
+  },
+  "menu.enter_room": {
+    "en": "Join the room",
+    "pt-PT": "Entrar na sala",
+    "pt-BR": "Entrar na sala"
+  },
+  "menu.back_one": {
+    "en": "Back",
+    "pt-PT": "Voltar",
+    "pt-BR": "Voltar"
+  },
+  "menu.help_keys": {
+    "en": "Enter: choose · Esc: back",
+    "pt-PT": "Enter escolhe · Esc volta",
+    "pt-BR": "Enter escolhe · Esc volta"
+  },
+  "menu.help_pad": {
+    "en": "A: choose · B: back",
+    "pt-PT": "A escolhe · B volta",
+    "pt-BR": "A escolhe · B volta"
+  },
+  "menu.help_keys_first": {
+    "en": "Enter: choose",
+    "pt-PT": "Enter escolhe",
+    "pt-BR": "Enter escolhe"
+  },
+  "menu.help_pad_first": {
+    "en": "A: choose",
+    "pt-PT": "A escolhe",
+    "pt-BR": "A escolhe"
+  },
+  "menu.no_open": {
+    "en": "This microphone will not open. Another program may be using it, or Windows does not allow it.",
+    "pt-PT": "Este microfone não abre. Outro programa pode estar a usá-lo, ou o Windows não deixa.",
+    "pt-BR": "Este microfone não abre. Outro programa pode estar usando, ou o Windows não permite."
+  }
+}

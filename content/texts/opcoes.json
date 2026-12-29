@@ -1,0 +1,312 @@
+{
+  "opcoes.title": {
+    "en": "Options",
+    "pt-PT": "Opções",
+    "pt-BR": "Opções"
+  },
+  "opcoes.picture": {
+    "en": "Graphics",
+    "pt-PT": "Imagem",
+    "pt-BR": "Imagem"
+  },
+  "opcoes.sound": {
+    "en": "Sound",
+    "pt-PT": "Som",
+    "pt-BR": "Som"
+  },
+  "opcoes.voice": {
+    "en": "Voice",
+    "pt-PT": "Voz",
+    "pt-BR": "Voz"
+  },
+  "opcoes.keys": {
+    "en": "Controls",
+    "pt-PT": "Comandos",
+    "pt-BR": "Controles"
+  },
+  "opcoes.access": {
+    "en": "Language, access",
+    "pt-PT": "Acesso e língua",
+    "pt-BR": "Acesso e idioma"
+  },
+  "opcoes.quality": {
+    "en": "Picture quality",
+    "pt-PT": "Qualidade da imagem",
+    "pt-BR": "Qualidade da imagem"
+  },
+  "opcoes.low": {
+    "en": "Low",
+    "pt-PT": "Baixa",
+    "pt-BR": "Baixa"
+  },
+  "opcoes.medium": {
+    "en": "Medium",
+    "pt-PT": "Média",
+    "pt-BR": "Média"
+  },
+  "opcoes.high": {
+    "en": "High",
+    "pt-PT": "Alta",
+    "pt-BR": "Alta"
+  },
+  "opcoes.full_screen": {
+    "en": "Full screen",
+    "pt-PT": "Ecrã inteiro",
+    "pt-BR": "Tela cheia"
+  },
+  "opcoes.resolution": {
+    "en": "Resolution",
+    "pt-PT": "Resolução",
+    "pt-BR": "Resolução"
+  },
+  "opcoes.as_monitor": {
+    "en": "As the monitor",
+    "pt-PT": "A do monitor",
+    "pt-BR": "A do monitor"
+  },
+  "opcoes.field_of_view": {
+    "en": "Field of view",
+    "pt-PT": "Campo de visão",
+    "pt-BR": "Campo de visão"
+  },
+  "opcoes.main_volume": {
+    "en": "Master volume",
+    "pt-PT": "Volume geral",
+    "pt-BR": "Volume geral"
+  },
+  "opcoes.effects_volume": {
+    "en": "Bags, bells and doors",
+    "pt-PT": "Malas, sinetas e portas",
+    "pt-BR": "Malas, sinetas e portas"
+  },
+  "opcoes.train_volume": {
+    "en": "Train and weather",
+    "pt-PT": "Comboio e tempo",
+    "pt-BR": "Trem e clima"
+  },
+  "opcoes.music_volume": {
+    "en": "Music",
+    "pt-PT": "Música",
+    "pt-BR": "Música"
+  },
+  "opcoes.voice_volume": {
+    "en": "Voices",
+    "pt-PT": "Vozes",
+    "pt-BR": "Vozes"
+  },
+  "opcoes.talk": {
+    "en": "Microphone mode",
+    "pt-PT": "Modo de falar",
+    "pt-BR": "Modo de falar"
+  },
+  "opcoes.talk_hold": {
+    "en": "Hold the key",
+    "pt-PT": "Manter premida",
+    "pt-BR": "Segurar a tecla"
+  },
+  "opcoes.talk_press": {
+    "en": "Press once",
+    "pt-PT": "Carregar uma vez",
+    "pt-BR": "Apertar uma vez"
+  },
+  "opcoes.talk_open": {
+    "en": "Always open",
+    "pt-PT": "Sempre aberto",
+    "pt-BR": "Sempre aberto"
+  },
+  "opcoes.captions": {
+    "en": "Captions",
+    "pt-PT": "Legendas",
+    "pt-BR": "Legendas"
+  },
+  "opcoes.hints": {
+    "en": "Hints",
+    "pt-PT": "Dicas",
+    "pt-BR": "Dicas"
+  },
+  "opcoes.shake": {
+    "en": "Screen shake",
+    "pt-PT": "Tremor do ecrã",
+    "pt-BR": "Tremor da tela"
+  },
+  "opcoes.fewer_flashes": {
+    "en": "Fewer flashes",
+    "pt-PT": "Menos clarões",
+    "pt-BR": "Menos clarões"
+  },
+  "opcoes.sensitivity": {
+    "en": "Look sensitivity",
+    "pt-PT": "Sensibilidade do olhar",
+    "pt-BR": "Sensibilidade da câmera"
+  },
+  "opcoes.invert": {
+    "en": "Invert up and down",
+    "pt-PT": "Trocar cima e baixo",
+    "pt-BR": "Inverter cima e baixo"
+  },
+  "opcoes.run_toggles": {
+    "en": "Press once to run",
+    "pt-PT": "Correr com um toque",
+    "pt-BR": "Correr com um toque"
+  },
+  "opcoes.crouch_toggles": {
+    "en": "Press once to crouch",
+    "pt-PT": "Agachar com um toque",
+    "pt-BR": "Agachar com um toque"
+  },
+  "opcoes.reset_keys": {
+    "en": "Reset to defaults",
+    "pt-PT": "Repor as teclas",
+    "pt-BR": "Restaurar as teclas"
+  },
+  "opcoes.press_a_key": {
+    "en": "Press a key",
+    "pt-PT": "Carrega numa tecla",
+    "pt-BR": "Aperte uma tecla"
+  },
+  "opcoes.act_forward": {
+    "en": "Forward",
+    "pt-PT": "Em frente",
+    "pt-BR": "Para a frente"
+  },
+  "opcoes.act_back": {
+    "en": "Back",
+    "pt-PT": "Para trás",
+    "pt-BR": "Para trás"
+  },
+  "opcoes.act_left": {
+    "en": "Left",
+    "pt-PT": "Esquerda",
+    "pt-BR": "Esquerda"
+  },
+  "opcoes.act_right": {
+    "en": "Right",
+    "pt-PT": "Direita",
+    "pt-BR": "Direita"
+  },
+  "opcoes.act_run": {
+    "en": "Run",
+    "pt-PT": "Correr",
+    "pt-BR": "Correr"
+  },
+  "opcoes.act_crouch": {
+    "en": "Crouch",
+    "pt-PT": "Agachar",
+    "pt-BR": "Agachar"
+  },
+  "opcoes.act_use": {
+    "en": "Use",
+    "pt-PT": "Usar",
+    "pt-BR": "Usar"
+  },
+  "opcoes.act_first": {
+    "en": "First in the bag",
+    "pt-PT": "Primeiro da mala",
+    "pt-BR": "Primeiro da mala"
+  },
+  "opcoes.act_second": {
+    "en": "Second in the bag",
+    "pt-PT": "Segundo da mala",
+    "pt-BR": "Segundo da mala"
+  },
+  "opcoes.act_third": {
+    "en": "Third in the bag",
+    "pt-PT": "Terceiro da mala",
+    "pt-BR": "Terceiro da mala"
+  },
+  "opcoes.act_put": {
+    "en": "Put in the bag",
+    "pt-PT": "Guardar na mala",
+    "pt-BR": "Guardar na mala"
+  },
+  "opcoes.act_cover": {
+    "en": "Lid of the tray",
+    "pt-PT": "Tampa do tabuleiro",
+    "pt-BR": "Tampa da bandeja"
+  },
+  "opcoes.act_give": {
+    "en": "Give and accept",
+    "pt-PT": "Dar e aceitar",
+    "pt-BR": "Dar e aceitar"
+  },
+  "opcoes.act_whistle": {
+    "en": "Whistle",
+    "pt-PT": "Assobiar",
+    "pt-BR": "Assobiar"
+  },
+  "opcoes.act_knock": {
+    "en": "Knock",
+    "pt-PT": "Bater",
+    "pt-BR": "Bater"
+  },
+  "opcoes.act_point": {
+    "en": "Point",
+    "pt-PT": "Apontar",
+    "pt-BR": "Apontar"
+  },
+  "opcoes.act_show_hands": {
+    "en": "Show your hands",
+    "pt-PT": "Mostrar as mãos",
+    "pt-BR": "Mostrar as mãos"
+  },
+  "opcoes.act_shrug": {
+    "en": "Shrug",
+    "pt-PT": "Encolher os ombros",
+    "pt-BR": "Dar de ombros"
+  },
+  "opcoes.act_wheel": {
+    "en": "Phrases, and shout",
+    "pt-PT": "Frases, e gritar",
+    "pt-BR": "Frases, e gritar"
+  },
+  "opcoes.act_talk": {
+    "en": "Speak",
+    "pt-PT": "Falar",
+    "pt-BR": "Falar"
+  },
+  "opcoes.act_ticket": {
+    "en": "Ticket",
+    "pt-PT": "Bilhete",
+    "pt-BR": "Bilhete"
+  },
+  "opcoes.act_menu": {
+    "en": "Menu",
+    "pt-PT": "Menu",
+    "pt-BR": "Menu"
+  },
+  "opcoes.on_keyboard": {
+    "en": "Keyboard",
+    "pt-PT": "Teclado",
+    "pt-BR": "Teclado"
+  },
+  "opcoes.on_pad": {
+    "en": "Controller",
+    "pt-PT": "Comando",
+    "pt-BR": "Controle"
+  },
+  "opcoes.pad_stick": {
+    "en": "Stick",
+    "pt-PT": "Analógico",
+    "pt-BR": "Analógico"
+  },
+  "opcoes.pad_cross": {
+    "en": "D-pad",
+    "pt-PT": "Cruz",
+    "pt-BR": "Direcional"
+  },
+  "opcoes.b_gives_up": {
+    "en": "B: cancel",
+    "pt-PT": "B desiste",
+    "pt-BR": "B desiste"
+  },
+  "opcoes.lost": {
+    "en": "Your options could not be read. They are back to the original ones.",
+    "pt-PT": "Não foi possível ler as tuas opções. Voltaram às de origem.",
+    "pt-BR": "Não foi possível ler as suas opções. Elas voltaram às originais."
+  },
+  "opcoes.not_saved": {
+    "en": "Your options cannot be saved. They last until you close the game.",
+    "pt-PT": "Não é possível guardar as tuas opções. Duram até fechares o jogo.",
+    "pt-BR": "Não é possível salvar as suas opções. Elas duram até você fechar o jogo."
+  }
+}

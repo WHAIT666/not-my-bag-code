@@ -1,0 +1,316 @@
+{
+  "geral.you": {
+    "en": "You",
+    "pt-PT": "Tu",
+    "pt-BR": "Você",
+    "nota": "No lugar de um nome, como em \"dono: Tu\""
+  },
+  "geral.you_object": {
+    "en": "you",
+    "pt-PT": "ti",
+    "pt-BR": "você",
+    "nota": "Depois de uma preposição, como em \"condenação para ti\""
+  },
+  "geral.player": {
+    "en": "Player {number}",
+    "pt-PT": "Jogador {number}",
+    "pt-BR": "Jogador {number}",
+    "nota": "Faz de nome de pessoa, sem artigo"
+  },
+  "geral.bag_mine": {
+    "en": "your bag",
+    "pt-PT": "a tua mala",
+    "pt-BR": "a sua mala"
+  },
+  "geral.bag_of": {
+    "en": "{person}'s bag",
+    "pt-PT": "a mala de {person}",
+    "pt-BR": "a mala de {person}"
+  },
+  "geral.and": {
+    "en": "{first} and {second}",
+    "pt-PT": "{first} e {second}",
+    "pt-BR": "{first} e {second}",
+    "nota": "Junta dois nomes"
+  },
+  "geral.item_cheese": {
+    "en": "the cheese",
+    "pt-PT": "o queijo",
+    "pt-BR": "o queijo"
+  },
+  "geral.item_bottle": {
+    "en": "the bottle",
+    "pt-PT": "a garrafa",
+    "pt-BR": "a garrafa"
+  },
+  "geral.item_inkwell": {
+    "en": "the inkwell",
+    "pt-PT": "o tinteiro",
+    "pt-BR": "o tinteiro"
+  },
+  "geral.item_bucket": {
+    "en": "the paint bucket",
+    "pt-PT": "o balde de tinta",
+    "pt-BR": "o balde de tinta"
+  },
+  "geral.item_clock": {
+    "en": "the cuckoo clock",
+    "pt-PT": "o relógio de cuco",
+    "pt-BR": "o relógio cuco"
+  },
+  "geral.item_chicken": {
+    "en": "the hen",
+    "pt-PT": "a galinha",
+    "pt-BR": "a galinha"
+  },
+  "geral.item_alarm": {
+    "en": "the alarm clock",
+    "pt-PT": "o despertador",
+    "pt-BR": "o despertador"
+  },
+  "geral.item_fish": {
+    "en": "the wrapped fish",
+    "pt-PT": "o peixe em jornal",
+    "pt-BR": "o peixe no jornal"
+  },
+  "geral.item_frog": {
+    "en": "the frog in a jar",
+    "pt-PT": "a rã no frasco",
+    "pt-BR": "a rã no pote"
+  },
+  "geral.item_coal": {
+    "en": "the coal sack",
+    "pt-PT": "o saco de carvão",
+    "pt-BR": "o saco de carvão"
+  },
+  "geral.item_ham": {
+    "en": "the ham",
+    "pt-PT": "o presunto",
+    "pt-BR": "o presunto"
+  },
+  "geral.item_bust": {
+    "en": "the minister's bust",
+    "pt-PT": "o busto do ministro",
+    "pt-BR": "o busto do ministro"
+  },
+  "geral.room_corridor_front": {
+    "en": "Front corridor",
+    "pt-PT": "Corredor da frente",
+    "pt-BR": "Corredor da frente"
+  },
+  "geral.room_corridor_middle": {
+    "en": "Middle corridor",
+    "pt-PT": "Corredor do meio",
+    "pt-BR": "Corredor do meio"
+  },
+  "geral.room_corridor_back": {
+    "en": "Rear corridor",
+    "pt-PT": "Corredor de trás",
+    "pt-BR": "Corredor de trás"
+  },
+  "geral.room_passage": {
+    "en": "Passage",
+    "pt-PT": "Passagem",
+    "pt-BR": "Passagem"
+  },
+  "geral.room_one": {
+    "en": "Cabin 1",
+    "pt-PT": "Cabina 1",
+    "pt-BR": "Cabine 1"
+  },
+  "geral.room_two": {
+    "en": "Cabin 2",
+    "pt-PT": "Cabina 2",
+    "pt-BR": "Cabine 2"
+  },
+  "geral.room_three": {
+    "en": "Cabin 3",
+    "pt-PT": "Cabina 3",
+    "pt-BR": "Cabine 3"
+  },
+  "geral.room_restaurant": {
+    "en": "Dining car",
+    "pt-PT": "Restaurante",
+    "pt-BR": "Restaurante"
+  },
+  "geral.room_luggage": {
+    "en": "Luggage",
+    "pt-PT": "Bagagens",
+    "pt-BR": "Bagagens"
+  },
+  "geral.room_mail": {
+    "en": "Mail room",
+    "pt-PT": "Correio",
+    "pt-BR": "Correio"
+  },
+  "geral.room_bunks": {
+    "en": "Bunks",
+    "pt-PT": "Beliches",
+    "pt-BR": "Beliches"
+  },
+  "geral.room_outside": {
+    "en": "Off the train",
+    "pt-PT": "Fora do comboio",
+    "pt-BR": "Fora do trem"
+  },
+  "geral.yes": {
+    "en": "Yes",
+    "pt-PT": "Sim",
+    "pt-BR": "Sim"
+  },
+  "geral.no": {
+    "en": "No",
+    "pt-PT": "Não",
+    "pt-BR": "Não"
+  },
+  "geral.understood": {
+    "en": "Got it",
+    "pt-PT": "Percebi",
+    "pt-BR": "Entendi"
+  },
+  "geral.thing_cheese": {
+    "en": "Cheese",
+    "pt-PT": "Queijo",
+    "pt-BR": "Queijo"
+  },
+  "geral.thing_bottle": {
+    "en": "Bottle",
+    "pt-PT": "Garrafa",
+    "pt-BR": "Garrafa"
+  },
+  "geral.thing_inkwell": {
+    "en": "Inkwell",
+    "pt-PT": "Tinteiro",
+    "pt-BR": "Tinteiro"
+  },
+  "geral.thing_bucket": {
+    "en": "Paint bucket",
+    "pt-PT": "Balde de tinta",
+    "pt-BR": "Balde de tinta"
+  },
+  "geral.thing_clock": {
+    "en": "Cuckoo clock",
+    "pt-PT": "Relógio de cuco",
+    "pt-BR": "Relógio cuco"
+  },
+  "geral.thing_chicken": {
+    "en": "Hen",
+    "pt-PT": "Galinha",
+    "pt-BR": "Galinha"
+  },
+  "geral.thing_alarm": {
+    "en": "Alarm clock",
+    "pt-PT": "Despertador",
+    "pt-BR": "Despertador"
+  },
+  "geral.thing_fish": {
+    "en": "Wrapped fish",
+    "pt-PT": "Peixe em jornal",
+    "pt-BR": "Peixe no jornal"
+  },
+  "geral.thing_frog": {
+    "en": "Frog in a jar",
+    "pt-PT": "Rã no frasco",
+    "pt-BR": "Rã no pote"
+  },
+  "geral.thing_coal": {
+    "en": "Coal sack",
+    "pt-PT": "Saco de carvão",
+    "pt-BR": "Saco de carvão"
+  },
+  "geral.thing_ham": {
+    "en": "Ham",
+    "pt-PT": "Presunto",
+    "pt-BR": "Presunto"
+  },
+  "geral.thing_bust": {
+    "en": "Minister's bust",
+    "pt-PT": "Busto do ministro",
+    "pt-BR": "Busto do ministro"
+  },
+  "geral.at_corridor_front": {
+    "en": "in the front corridor",
+    "pt-PT": "no corredor da frente",
+    "pt-BR": "no corredor da frente"
+  },
+  "geral.at_corridor_middle": {
+    "en": "in the middle corridor",
+    "pt-PT": "no corredor do meio",
+    "pt-BR": "no corredor do meio"
+  },
+  "geral.at_corridor_back": {
+    "en": "in the rear corridor",
+    "pt-PT": "no corredor de trás",
+    "pt-BR": "no corredor de trás"
+  },
+  "geral.at_passage": {
+    "en": "in the passage",
+    "pt-PT": "na passagem",
+    "pt-BR": "na passagem"
+  },
+  "geral.at_one": {
+    "en": "in cabin 1",
+    "pt-PT": "na cabina 1",
+    "pt-BR": "na cabine 1"
+  },
+  "geral.at_two": {
+    "en": "in cabin 2",
+    "pt-PT": "na cabina 2",
+    "pt-BR": "na cabine 2"
+  },
+  "geral.at_three": {
+    "en": "in cabin 3",
+    "pt-PT": "na cabina 3",
+    "pt-BR": "na cabine 3"
+  },
+  "geral.at_restaurant": {
+    "en": "in the dining car",
+    "pt-PT": "no Restaurante",
+    "pt-BR": "no Restaurante"
+  },
+  "geral.at_luggage": {
+    "en": "in the luggage car",
+    "pt-PT": "nas Bagagens",
+    "pt-BR": "nas Bagagens"
+  },
+  "geral.at_mail": {
+    "en": "in the mail room",
+    "pt-PT": "no Correio",
+    "pt-BR": "no Correio"
+  },
+  "geral.at_bunks": {
+    "en": "in the bunks",
+    "pt-PT": "nos Beliches",
+    "pt-BR": "nos Beliches"
+  },
+  "geral.coins_hidden": {
+    "en": "Escaped {coins}",
+    "pt-PT": "Escapou {coins}",
+    "pt-BR": "Escapou {coins}"
+  },
+  "geral.coins_home": {
+    "en": "Escaped in your bag {coins}",
+    "pt-PT": "Escapou na tua mala {coins}",
+    "pt-BR": "Escapou na sua mala {coins}"
+  },
+  "geral.coins_votes": {
+    "en": "Votes {coins}",
+    "pt-PT": "Votos {coins}",
+    "pt-BR": "Votos {coins}"
+  },
+  "geral.coins_framed": {
+    "en": "Blamed on another {coins}",
+    "pt-PT": "Culparam outro {coins}",
+    "pt-BR": "Culparam outro {coins}"
+  },
+  "geral.coins_fines": {
+    "en": "Fine {coins}",
+    "pt-PT": "Multa {coins}",
+    "pt-BR": "Multa {coins}"
+  },
+  "geral.coins_tips": {
+    "en": "Tips {coins}",
+    "pt-PT": "Gorjetas {coins}",
+    "pt-BR": "Gorjetas {coins}"
+  }
+}

@@ -1,0 +1,372 @@
+{
+  "sala.create": {
+    "en": "Create a room",
+    "pt-PT": "Criar sala",
+    "pt-BR": "Criar sala"
+  },
+  "sala.type_code": {
+    "en": "Or type the code you were given:",
+    "pt-PT": "Ou escreve o código que te deram:",
+    "pt-BR": "Ou digite o código que te deram:"
+  },
+  "sala.enter": {
+    "en": "Join",
+    "pt-PT": "Entrar",
+    "pt-BR": "Entrar"
+  },
+  "sala.copy": {
+    "en": "Copy",
+    "pt-PT": "Copiar",
+    "pt-BR": "Copiar"
+  },
+  "sala.leave": {
+    "en": "Leave the room",
+    "pt-PT": "Sair da sala",
+    "pt-BR": "Sair da sala"
+  },
+  "sala.invite": {
+    "en": "Invite friends who are online. They must be in the game, on \"Play with friends\".",
+    "pt-PT": "Convidar amigos ligados. Têm de estar no jogo, em \"Jogar com amigos\".",
+    "pt-BR": "Convide amigos que estão online. Eles precisam estar no jogo, em \"Jogar com amigos\"."
+  },
+  "sala.busy": {
+    "en": "Talking to Steam...",
+    "pt-PT": "A falar com a Steam...",
+    "pt-BR": "Falando com a Steam..."
+  },
+  "sala.no_steam": {
+    "en": "Could not reach Steam. Is it open and signed in?",
+    "pt-PT": "Não consegui ligar à Steam. Está aberta e com sessão iniciada?",
+    "pt-BR": "Não consegui conectar à Steam. Ela está aberta e com a conta conectada?"
+  },
+  "sala.lost": {
+    "en": "You lost the connection to the person who created the room.",
+    "pt-PT": "Perdeste a ligação a quem criou a sala.",
+    "pt-BR": "Você perdeu a conexão com quem criou a sala."
+  },
+  "sala.wrong_code": {
+    "en": "That code does not exist. Check the letters with whoever gave it to you.",
+    "pt-PT": "Esse código não existe. Confirma as letras com quem to deu.",
+    "pt-BR": "Esse código não existe. Confirme as letras com quem te passou."
+  },
+  "sala.not_created": {
+    "en": "Steam could not create the room. Try again.",
+    "pt-PT": "A Steam não conseguiu criar a sala. Tenta outra vez.",
+    "pt-BR": "A Steam não conseguiu criar a sala. Tente de novo."
+  },
+  "sala.badly_created": {
+    "en": "The room was not set up properly. Try again.",
+    "pt-PT": "A sala não ficou bem criada. Tenta outra vez.",
+    "pt-BR": "A sala não foi criada direito. Tente de novo."
+  },
+  "sala.no_answer": {
+    "en": "Steam did not answer. Try again.",
+    "pt-PT": "A Steam não respondeu. Tenta outra vez.",
+    "pt-BR": "A Steam não respondeu. Tente de novo."
+  },
+  "sala.gone": {
+    "en": "That room no longer exists.",
+    "pt-PT": "Essa sala já não existe.",
+    "pt-BR": "Essa sala não existe mais."
+  },
+  "sala.full": {
+    "en": "The room already has {size} people.",
+    "pt-PT": "A sala já tem {size} pessoas.",
+    "pt-BR": "A sala já tem {size} pessoas."
+  },
+  "sala.refused": {
+    "en": "Steam did not let you in ({reason}).",
+    "pt-PT": "A Steam não te deixou entrar ({reason}).",
+    "pt-BR": "A Steam não deixou você entrar ({reason})."
+  },
+  "sala.other_game": {
+    "en": "That room belongs to another game.",
+    "pt-PT": "Essa sala é de outro jogo.",
+    "pt-BR": "Essa sala é de outro jogo."
+  },
+  "sala.other_version": {
+    "en": "That room uses another version of the game. Both of you should update.",
+    "pt-PT": "Essa sala usa outra versão do jogo. Atualizem os dois.",
+    "pt-BR": "Essa sala usa outra versão do jogo. Atualizem os dois."
+  },
+  "sala.host_left": {
+    "en": "Whoever created that room has left.",
+    "pt-PT": "Quem criou essa sala já saiu.",
+    "pt-BR": "Quem criou essa sala já saiu."
+  },
+  "sala.erase": {
+    "en": "Erase",
+    "pt-PT": "Apagar",
+    "pt-BR": "Apagar"
+  },
+  "sala.title": {
+    "en": "{person}'s room",
+    "pt-PT": "Sala de {person}",
+    "pt-BR": "Sala de {person}"
+  },
+  "sala.copied": {
+    "en": "Copied",
+    "pt-PT": "Copiado",
+    "pt-BR": "Copiado"
+  },
+  "sala.invite_short": {
+    "en": "Invite",
+    "pt-PT": "Convidar",
+    "pt-BR": "Convidar"
+  },
+  "sala.invite_title": {
+    "en": "Invite friends",
+    "pt-PT": "Convidar amigos",
+    "pt-BR": "Convidar amigos"
+  },
+  "sala.invited_short": {
+    "en": "Invited",
+    "pt-PT": "Convite enviado",
+    "pt-BR": "Convite enviado"
+  },
+  "sala.nobody_online": {
+    "en": "None of your friends are online on Steam now. You can also give them the room code.",
+    "pt-PT": "Nenhum amigo teu está ligado à Steam agora. Também lhes podes dar o código da sala.",
+    "pt-BR": "Nenhum amigo seu está conectado à Steam agora. Você também pode passar o código da sala."
+  },
+  "sala.free": {
+    "en": "Free seat",
+    "pt-PT": "Lugar livre",
+    "pt-BR": "Lugar livre"
+  },
+  "sala.ready": {
+    "en": "Ready",
+    "pt-PT": "Pronto",
+    "pt-BR": "Pronto"
+  },
+  "sala.choosing": {
+    "en": "Choosing",
+    "pt-PT": "A escolher",
+    "pt-BR": "Escolhendo"
+  },
+  "sala.i_am_ready": {
+    "en": "I am ready",
+    "pt-PT": "Estou pronto",
+    "pt-BR": "Estou pronto"
+  },
+  "sala.not_ready": {
+    "en": "Not ready yet",
+    "pt-PT": "Afinal ainda não",
+    "pt-BR": "Ainda não"
+  },
+  "sala.leave_short": {
+    "en": "Leave",
+    "pt-PT": "Sair",
+    "pt-BR": "Sair"
+  },
+  "sala.leave_sure": {
+    "en": "This room is yours. If you leave, it closes for everybody.",
+    "pt-PT": "Esta sala é tua. Se saíres, fecha para toda a gente.",
+    "pt-BR": "Esta sala é sua. Se você sair, ela fecha para todo mundo."
+  },
+  "sala.character": {
+    "en": "Character",
+    "pt-PT": "Personagem",
+    "pt-BR": "Personagem"
+  },
+  "sala.widow": {
+    "en": "The widow",
+    "pt-PT": "A viúva",
+    "pt-BR": "A viúva"
+  },
+  "sala.salesman": {
+    "en": "The salesman",
+    "pt-PT": "O caixeiro-viajante",
+    "pt-BR": "O caixeiro-viajante"
+  },
+  "sala.conductor": {
+    "en": "The maestro",
+    "pt-PT": "O maestro",
+    "pt-BR": "O maestro"
+  },
+  "sala.nurse": {
+    "en": "The nurse",
+    "pt-PT": "A enfermeira",
+    "pt-BR": "A enfermeira"
+  },
+  "sala.colour": {
+    "en": "Colour",
+    "pt-PT": "Cor",
+    "pt-BR": "Cor"
+  },
+  "sala.stations": {
+    "en": "Stations",
+    "pt-PT": "Estações",
+    "pt-BR": "Estações"
+  },
+  "sala.service": {
+    "en": "On-board service",
+    "pt-PT": "Serviço de bordo",
+    "pt-BR": "Serviço de bordo"
+  },
+  "sala.start": {
+    "en": "Start",
+    "pt-PT": "Começar",
+    "pt-BR": "Começar"
+  },
+  "sala.wait_host": {
+    "en": "Whoever made the room starts the match",
+    "pt-PT": "Quem criou a sala é que começa",
+    "pt-BR": "Quem criou a sala é que começa"
+  },
+  "sala.missing": {
+    "en": "{people} {people|person is|people are} not ready yet",
+    "pt-PT": "{people|Falta|Faltam} {people} {people|pessoa ficar pronta|pessoas ficarem prontas}",
+    "pt-BR": "{people|Falta|Faltam} {people} {people|pessoa ficar pronta|pessoas ficarem prontas}"
+  },
+  "sala.with_passengers": {
+    "en": "The game plays the empty seats",
+    "pt-PT": "O jogo joga pelos lugares vazios",
+    "pt-BR": "O jogo joga pelos lugares vazios"
+  },
+  "sala.all_ready": {
+    "en": "Everybody is ready",
+    "pt-PT": "Toda a gente está pronta",
+    "pt-BR": "Todo mundo está pronto"
+  },
+  "sala.no_microphone": {
+    "en": "No microphone: you play with ready-made phrases",
+    "pt-PT": "Sem microfone: jogas com frases prontas",
+    "pt-BR": "Sem microfone: você joga com frases prontas"
+  },
+  "sala.shout_again": {
+    "en": "Your shout is set · Set it again",
+    "pt-PT": "Grito afinado · Afinar outra vez",
+    "pt-BR": "Grito ajustado · Ajustar de novo"
+  },
+  "sala.shout_first": {
+    "en": "Set your shout. Until then, only {key} shouts",
+    "pt-PT": "Afinar o grito. Até lá, só grita a tecla {key}",
+    "pt-BR": "Ajustar o grito. Até lá, só a tecla {key} grita"
+  },
+  "sala.shout_title": {
+    "en": "Set your shout",
+    "pt-PT": "Afinar o grito",
+    "pt-BR": "Ajustar o grito"
+  },
+  "sala.shout_how": {
+    "en": "How loud is your shout?",
+    "pt-PT": "Que força tem o teu grito?",
+    "pt-BR": "Qual é a força do seu grito?"
+  },
+  "sala.shout_explain": {
+    "en": "Say three phrases out loud, as if to somebody in the next room. Then shout three times. It takes half a minute, and only you hear it.",
+    "pt-PT": "Diz três frases em voz alta, como para alguém na divisão ao lado. Depois grita três vezes. Demora meio minuto, e ninguém da sala te ouve.",
+    "pt-BR": "Diga três frases em voz alta, como para alguém no cômodo ao lado. Depois grite três vezes. Leva meio minuto, e ninguém da sala ouve você."
+  },
+  "sala.shout_go": {
+    "en": "Begin",
+    "pt-PT": "Começar",
+    "pt-BR": "Começar"
+  },
+  "sala.shout_failed": {
+    "en": "That did not work",
+    "pt-PT": "Não deu",
+    "pt-BR": "Não deu"
+  },
+  "sala.shout_same": {
+    "en": "Your shouts were almost as loud as your speech. Turn the microphone down in Windows, and try again.",
+    "pt-PT": "Os teus gritos ficaram quase iguais à fala alta. Baixa o volume do microfone no Windows e tenta outra vez.",
+    "pt-BR": "Seus gritos ficaram quase iguais à fala alta. Abaixe o volume do microfone no Windows e tente de novo."
+  },
+  "sala.shout_unplugged": {
+    "en": "The microphone changed or was unplugged. Try again.",
+    "pt-PT": "O microfone mudou ou foi desligado. Tenta outra vez.",
+    "pt-BR": "O microfone mudou ou foi desconectado. Tente de novo."
+  },
+  "sala.shout_quiet": {
+    "en": "Quiet for a moment",
+    "pt-PT": "Silêncio, um instante",
+    "pt-BR": "Silêncio, um instante"
+  },
+  "sala.speak_ready": {
+    "en": "Get ready to speak",
+    "pt-PT": "Prepara-te para falar alto",
+    "pt-BR": "Prepare-se para falar alto"
+  },
+  "sala.speak_now": {
+    "en": "Say it out loud",
+    "pt-PT": "Fala alto",
+    "pt-BR": "Fale alto"
+  },
+  "sala.shout_ready": {
+    "en": "Get ready to shout",
+    "pt-PT": "Prepara-te para gritar",
+    "pt-BR": "Prepare-se para gritar"
+  },
+  "sala.shout_now": {
+    "en": "Shout!",
+    "pt-PT": "Grita!",
+    "pt-BR": "Grite!"
+  },
+  "sala.shout_count": {
+    "en": "{number} of {all}",
+    "pt-PT": "{number} de {all}",
+    "pt-BR": "{number} de {all}"
+  },
+  "sala.phrase_1": {
+    "en": "Hand me the suitcase, quickly.",
+    "pt-PT": "Passa-me a mala, depressa.",
+    "pt-BR": "Me passa a mala, rápido."
+  },
+  "sala.phrase_2": {
+    "en": "I saw somebody touching it.",
+    "pt-PT": "Vi alguém a mexer aí.",
+    "pt-BR": "Vi alguém mexendo aí."
+  },
+  "sala.phrase_3": {
+    "en": "Trust me, it is not mine.",
+    "pt-PT": "Confia em mim, não é minha.",
+    "pt-BR": "Confia em mim, não é minha."
+  },
+  "sala.shout_1": {
+    "en": "IT IS NOT MINE!",
+    "pt-PT": "NÃO É MINHA!",
+    "pt-BR": "NÃO É MINHA!"
+  },
+  "sala.shout_2": {
+    "en": "IT WASN'T ME!",
+    "pt-PT": "NÃO FUI EU!",
+    "pt-BR": "NÃO FUI EU!"
+  },
+  "sala.shout_3": {
+    "en": "LOOK OUT!",
+    "pt-PT": "CUIDADO!",
+    "pt-BR": "CUIDADO!"
+  },
+  "sala.shout_noise": {
+    "en": "Now the game makes a noise",
+    "pt-PT": "Agora o jogo faz um barulho",
+    "pt-BR": "Agora o jogo faz um barulho"
+  },
+  "sala.shout_done": {
+    "en": "Done",
+    "pt-PT": "Está feito",
+    "pt-BR": "Está feito"
+  },
+  "sala.shout_speakers": {
+    "en": "Your microphone hears the game. With headphones, your shouts count better.",
+    "pt-PT": "O teu microfone ouve o jogo. Com auscultadores, os teus gritos contam melhor.",
+    "pt-BR": "Seu microfone ouve o jogo. Com fones, seus gritos contam melhor."
+  },
+  "sala.shout_unheard": {
+    "en": "I did not hear you. Let us repeat this one.",
+    "pt-PT": "Não te ouvi. Vamos repetir esta.",
+    "pt-BR": "Não ouvi você. Vamos repetir esta."
+  },
+  "sala.microphone_busy": {
+    "en": "Your microphone will not open. Another program may be using it.",
+    "pt-PT": "O teu microfone não abre. Outro programa pode estar a usá-lo.",
+    "pt-BR": "O seu microfone não abre. Outro programa pode estar usando."
+  },
+  "sala.watching": {
+    "en": "You are here to watch: six people play.",
+    "pt-PT": "Estás só a ver: jogam seis pessoas.",
+    "pt-BR": "Você está só assistindo: jogam seis pessoas."
+  }
+}

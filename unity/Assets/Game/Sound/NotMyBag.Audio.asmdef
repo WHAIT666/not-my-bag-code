@@ -1,0 +1,5 @@
+{
+  "name": "NotMyBag.Audio",
+  "rootNamespace": "NotMyBag.Audio",
+  "references": ["NotMyBag.Rules", "NotMyBag.Client", "NotMyBag.Match", "MetaVoiceChat", "FishNet.Runtime", "GameKit.Dependencies"]
+}

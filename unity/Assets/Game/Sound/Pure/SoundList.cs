@@ -1,0 +1,151 @@
+#nullable enable
+using System.Collections.Generic;
+using System.Linq;
+
+namespace NotMyBag.Audio
+{
+    public sealed class SoundInfo
+    {
+        public SoundInfo(string name, float reach, bool loops, int takes, int level) { Name = name; Reach = reach; Loops = loops; Takes = takes; Level = level; }
+        public string Name { get; }
+        /// <summary>Metres. 0 for what sounds the same everywhere.</summary>
+        public float Reach { get; }
+        public bool Loops { get; }
+        public int Takes { get; }
+        /// <summary>The loudness of the file, in dB below full scale.</summary>
+        public int Level { get; }
+    }
+
+    /// <summary>Every sound of the game. Written by tools/sons.py from docs/SONS.md: do not edit.</summary>
+    public static class SoundList
+    {
+        public static IReadOnlyList<SoundInfo> All { get; } = new[]
+        {
+            new SoundInfo("train_idle_loop", 0f, true, 1, -42),
+            new SoundInfo("train_depart", 0f, false, 1, -24),
+            new SoundInfo("train_wheels_loop", 0f, true, 1, -38),
+            new SoundInfo("train_wheels_tunnel_loop", 0f, true, 1, -32),
+            new SoundInfo("train_creak", 0f, false, 3, -36),
+            new SoundInfo("train_tunnel_near", 0f, false, 1, -18),
+            new SoundInfo("train_whistle", 0f, false, 1, -18),
+            new SoundInfo("train_tunnel_in", 0f, false, 1, -22),
+            new SoundInfo("train_tunnel_out", 0f, false, 1, -24),
+            new SoundInfo("train_brake", 0f, false, 1, -14),
+            new SoundInfo("door_open", 10f, false, 2, -26),
+            new SoundInfo("door_close", 10f, false, 2, -26),
+            new SoundInfo("door_bump", 10f, false, 1, -28),
+            new SoundInfo("bag_latch", 5f, false, 3, -18),
+            new SoundInfo("bag_lid_open", 3f, false, 2, -28),
+            new SoundInfo("bag_close", 3f, false, 2, -28),
+            new SoundInfo("bag_put", 0f, false, 2, -28),
+            new SoundInfo("bag_take", 0f, false, 2, -28),
+            new SoundInfo("bag_seal", 8f, false, 1, -22),
+            new SoundInfo("bag_locked", 0f, false, 1, -28),
+            new SoundInfo("bag_alive", 3f, false, 4, -28),
+            new SoundInfo("item_cuckoo", 12f, false, 1, -20),
+            new SoundInfo("item_alarm", 12f, false, 1, -20),
+            new SoundInfo("item_flies_loop", 3f, true, 1, -34),
+            new SoundInfo("item_chicken", 5f, false, 3, -26),
+            new SoundInfo("item_frog", 3f, false, 2, -28),
+            new SoundInfo("item_bucket", 3f, false, 2, -30),
+            new SoundInfo("item_down_small", 0f, false, 1, -22),
+            new SoundInfo("item_down_large", 0f, false, 1, -20),
+            new SoundInfo("item_pass", 0f, false, 1, -28),
+            new SoundInfo("item_pocket", 0f, false, 1, -30),
+            new SoundInfo("item_refused", 0f, false, 1, -28),
+            new SoundInfo("service_bell", 0f, false, 1, -20),
+            new SoundInfo("service_curtain", 8f, false, 2, -28),
+            new SoundInfo("service_coin", 8f, false, 1, -24),
+            new SoundInfo("service_complaint", 10f, false, 4, -22),
+            new SoundInfo("service_not_soup", 16f, false, 2, -16),
+            new SoundInfo("tray_pick", 6f, false, 1, -28),
+            new SoundInfo("tray_fill", 5f, false, 1, -28),
+            new SoundInfo("tray_return", 6f, false, 1, -28),
+            new SoundInfo("tray_lid", 3f, false, 2, -28),
+            new SoundInfo("serve_soup", 4f, false, 1, -28),
+            new SoundInfo("serve_window", 5f, false, 1, -26),
+            new SoundInfo("serve_bed", 5f, false, 1, -28),
+            new SoundInfo("serve_crates", 5f, false, 1, -26),
+            new SoundInfo("step_wood", 5f, false, 4, -26),
+            new SoundInfo("step_carpet", 4f, false, 4, -30),
+            new SoundInfo("noise_whistle", 16f, false, 2, -20),
+            new SoundInfo("noise_knock", 16f, false, 2, -18),
+            new SoundInfo("noise_point", 0f, false, 1, -30),
+            new SoundInfo("inspector_gong", 0f, false, 1, -14),
+            new SoundInfo("inspector_step", 0f, false, 4, -24),
+            new SoundInfo("inspector_lantern", 0f, false, 1, -24),
+            new SoundInfo("trial_open", 0f, false, 1, -20),
+            new SoundInfo("trial_vote", 0f, false, 1, -20),
+            new SoundInfo("trial_vote_cast", 0f, false, 1, -28),
+            new SoundInfo("trial_stamp", 0f, false, 1, -16),
+            new SoundInfo("trial_tie", 0f, false, 1, -20),
+            new SoundInfo("replay_innocent", 0f, false, 1, -20),
+            new SoundInfo("replay_coins", 0f, false, 3, -26),
+            new SoundInfo("voice_widow_not_mine", 8f, false, 1, -20),
+            new SoundInfo("voice_widow_it_was", 8f, false, 1, -20),
+            new SoundInfo("voice_widow_saw_touching", 8f, false, 1, -20),
+            new SoundInfo("voice_widow_look_hands", 8f, false, 1, -20),
+            new SoundInfo("voice_widow_come_here", 8f, false, 1, -20),
+            new SoundInfo("voice_widow_take_this", 8f, false, 1, -20),
+            new SoundInfo("voice_widow_trust_me", 8f, false, 1, -20),
+            new SoundInfo("voice_widow_look_out", 8f, false, 1, -20),
+            new SoundInfo("voice_widow_trial_saw", 0f, false, 1, -20),
+            new SoundInfo("voice_widow_trial_hands", 0f, false, 1, -20),
+            new SoundInfo("voice_widow_trial_served", 0f, false, 1, -20),
+            new SoundInfo("voice_widow_shout", 16f, false, 2, -14),
+            new SoundInfo("voice_salesman_not_mine", 8f, false, 1, -20),
+            new SoundInfo("voice_salesman_it_was", 8f, false, 1, -20),
+            new SoundInfo("voice_salesman_saw_touching", 8f, false, 1, -20),
+            new SoundInfo("voice_salesman_look_hands", 8f, false, 1, -20),
+            new SoundInfo("voice_salesman_come_here", 8f, false, 1, -20),
+            new SoundInfo("voice_salesman_take_this", 8f, false, 1, -20),
+            new SoundInfo("voice_salesman_trust_me", 8f, false, 1, -20),
+            new SoundInfo("voice_salesman_look_out", 8f, false, 1, -20),
+            new SoundInfo("voice_salesman_trial_saw", 0f, false, 1, -20),
+            new SoundInfo("voice_salesman_trial_hands", 0f, false, 1, -20),
+            new SoundInfo("voice_salesman_trial_served", 0f, false, 1, -20),
+            new SoundInfo("voice_salesman_shout", 16f, false, 2, -14),
+            new SoundInfo("voice_maestro_not_mine", 8f, false, 1, -20),
+            new SoundInfo("voice_maestro_it_was", 8f, false, 1, -20),
+            new SoundInfo("voice_maestro_saw_touching", 8f, false, 1, -20),
+            new SoundInfo("voice_maestro_look_hands", 8f, false, 1, -20),
+            new SoundInfo("voice_maestro_come_here", 8f, false, 1, -20),
+            new SoundInfo("voice_maestro_take_this", 8f, false, 1, -20),
+            new SoundInfo("voice_maestro_trust_me", 8f, false, 1, -20),
+            new SoundInfo("voice_maestro_look_out", 8f, false, 1, -20),
+            new SoundInfo("voice_maestro_trial_saw", 0f, false, 1, -20),
+            new SoundInfo("voice_maestro_trial_hands", 0f, false, 1, -20),
+            new SoundInfo("voice_maestro_trial_served", 0f, false, 1, -20),
+            new SoundInfo("voice_maestro_shout", 16f, false, 2, -14),
+            new SoundInfo("voice_nurse_not_mine", 8f, false, 1, -20),
+            new SoundInfo("voice_nurse_it_was", 8f, false, 1, -20),
+            new SoundInfo("voice_nurse_saw_touching", 8f, false, 1, -20),
+            new SoundInfo("voice_nurse_look_hands", 8f, false, 1, -20),
+            new SoundInfo("voice_nurse_come_here", 8f, false, 1, -20),
+            new SoundInfo("voice_nurse_take_this", 8f, false, 1, -20),
+            new SoundInfo("voice_nurse_trust_me", 8f, false, 1, -20),
+            new SoundInfo("voice_nurse_look_out", 8f, false, 1, -20),
+            new SoundInfo("voice_nurse_trial_saw", 0f, false, 1, -20),
+            new SoundInfo("voice_nurse_trial_hands", 0f, false, 1, -20),
+            new SoundInfo("voice_nurse_trial_served", 0f, false, 1, -20),
+            new SoundInfo("voice_nurse_shout", 16f, false, 2, -14),
+            new SoundInfo("ui_move", 0f, false, 1, -34),
+            new SoundInfo("ui_select", 0f, false, 1, -28),
+            new SoundInfo("ui_back", 0f, false, 1, -30),
+            new SoundInfo("ui_error", 0f, false, 1, -28),
+            new SoundInfo("ui_copied", 0f, false, 1, -28),
+            new SoundInfo("ui_card", 0f, false, 1, -28),
+            new SoundInfo("room_join", 0f, false, 1, -26),
+            new SoundInfo("room_leave", 0f, false, 1, -28),
+            new SoundInfo("weather_rain_loop", 0f, true, 1, -42),
+            new SoundInfo("weather_wind_loop", 0f, true, 1, -42),
+            new SoundInfo("weather_thunder", 0f, false, 2, -32),
+            new SoundInfo("music_menu", 0f, true, 1, -28),
+            new SoundInfo("music_lobby", 0f, true, 1, -36),
+            new SoundInfo("music_trial", 0f, true, 1, -42),
+            new SoundInfo("music_end", 0f, false, 1, -28)
+        };
+
+        public static IReadOnlyDictionary<string, SoundInfo> ByName { get; } = All.ToDictionary(s => s.Name);
+    }
+}

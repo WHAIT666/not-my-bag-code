@@ -1,0 +1,6 @@
+{
+  "name": "NotMyBag.Editor",
+  "rootNamespace": "NotMyBag.Editor",
+  "references": ["NotMyBag.Bootstrap", "NotMyBag.Client", "Unity.RenderPipelines.Core.Runtime", "Unity.RenderPipelines.Universal.Runtime"],
+  "includePlatforms": ["Editor"]
+}

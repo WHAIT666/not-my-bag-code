@@ -1,0 +1,31 @@
+/* The four letter sizes of docs/ECRAS.md, for the three choices of the player. The font itself is chosen in Look.cs. */
+.text-100 { --s: 30px; --m: 36px; --l: 54px; }
+.text-125 { --s: 37.5px; --m: 45px; --l: 60px; }
+.text-150 { --s: 45px; --m: 54px; --l: 60px; }
+
+.words { color: #E6D9BC; margin: 0; padding: 0; white-space: normal; flex-shrink: 0; }
+.words-s { font-size: var(--s); }
+.words-m { font-size: var(--m); }
+.words-l { font-size: var(--l); letter-spacing: 2px; }
+.words-xl { font-size: 72px; letter-spacing: 3px; }
+.name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; flex-shrink: 1; }
+.title { font-size: 120px; letter-spacing: 23px; white-space: nowrap; }
+.ink { color: #0E1626; }
+
+.box { padding: 6px 24px; flex-direction: row; align-items: center; flex-shrink: 0; }
+.column { flex-direction: column; justify-content: center; align-items: stretch; flex-grow: 1; flex-shrink: 1; flex-basis: 0; }
+.press { padding-left: 42px; }
+.press:disabled .words { opacity: 0.6; }
+.setting { justify-content: space-between; }
+.value { position: absolute; top: 0; bottom: 0; -unity-text-align: middle-center; white-space: nowrap; }
+.key { padding: 0; justify-content: center; }
+.code { letter-spacing: 12px; white-space: nowrap; }
+.stacked { flex-direction: column; align-items: flex-start; justify-content: center; }
+.keycap { border-width: 3px; border-color: #E6D9BC; min-width: 60px; padding: 0 9px; align-items: center; flex-shrink: 0; }
+.slot { padding: 6px 18px; }
+.faint > .column > .words { opacity: 0.6; }
+.noise { position: absolute; translate: -50% -50%; padding: 6px 18px; background-color: rgba(14, 22, 38, 0.85); }
+.head { position: absolute; translate: -50% -100%; padding: 3px 12px 3px 6px; flex-direction: row; align-items: center; background-color: rgba(14, 22, 38, 0.7); }
+.head .seat { margin-right: 9px; }
+.person { padding: 6px 12px; }
+.who { padding: 0; flex-grow: 1; flex-shrink: 1; flex-basis: 0; height: 84px; }

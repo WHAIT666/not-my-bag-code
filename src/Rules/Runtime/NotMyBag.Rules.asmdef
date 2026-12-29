@@ -1,0 +1,7 @@
+{
+  "name": "NotMyBag.Rules",
+  "rootNamespace": "NotMyBag.Rules",
+  "references": [],
+  "autoReferenced": false,
+  "noEngineReferences": true
+}

@@ -1,0 +1,417 @@
+{
+  "viagem.not_soup": {
+    "en": "\"This is not soup!\"",
+    "pt-PT": "\"Isto não é sopa!\"",
+    "pt-BR": "\"Isto não é sopa!\""
+  },
+  "viagem.under_lid": {
+    "en": "Under the lid",
+    "pt-PT": "Sob a tampa",
+    "pt-BR": "Sob a tampa"
+  },
+  "viagem.in_hand": {
+    "en": "In your hand",
+    "pt-PT": "Na mão",
+    "pt-BR": "Na mão"
+  },
+  "viagem.in_coat": {
+    "en": "In your coat",
+    "pt-PT": "No casaco",
+    "pt-BR": "No casaco"
+  },
+  "viagem.tray_soup": {
+    "en": "Tray of soup",
+    "pt-PT": "Tabuleiro com sopa",
+    "pt-BR": "Bandeja com sopa"
+  },
+  "viagem.tray_empty": {
+    "en": "Empty tray",
+    "pt-PT": "Tabuleiro vazio",
+    "pt-BR": "Bandeja vazia"
+  },
+  "viagem.give": {
+    "en": "Give {item} to {person}",
+    "pt-PT": "Dar {item} a {person}",
+    "pt-BR": "Dar {item} para {person}"
+  },
+  "viagem.door_open": {
+    "en": "Open the door",
+    "pt-PT": "Abrir a porta",
+    "pt-BR": "Abrir a porta"
+  },
+  "viagem.bag_open": {
+    "en": "Open {bag}",
+    "pt-PT": "Abrir {bag}",
+    "pt-BR": "Abrir {bag}"
+  },
+  "viagem.bag_sealed": {
+    "en": "Sealed: {bag}",
+    "pt-PT": "{^bag} está selada",
+    "pt-BR": "{^bag} está lacrada"
+  },
+  "viagem.bag_opening": {
+    "en": "Opening {bag}...",
+    "pt-PT": "A abrir {bag}...",
+    "pt-BR": "Abrindo {bag}..."
+  },
+  "viagem.bag_put": {
+    "en": "Put it here",
+    "pt-PT": "Guardar aqui",
+    "pt-BR": "Guardar aqui"
+  },
+  "viagem.bag_full": {
+    "en": "Full: {count} of {all}",
+    "pt-PT": "Cheia: {count} de {all}",
+    "pt-BR": "Cheia: {count} de {all}"
+  },
+  "viagem.bag_close": {
+    "en": "Close",
+    "pt-PT": "Fechar",
+    "pt-BR": "Fechar"
+  },
+  "viagem.tray_return": {
+    "en": "Return the tray",
+    "pt-PT": "Devolver o tabuleiro",
+    "pt-BR": "Devolver a bandeja"
+  },
+  "viagem.tray_fill": {
+    "en": "Fill the tray with soup",
+    "pt-PT": "Encher o tabuleiro de sopa",
+    "pt-BR": "Encher a bandeja de sopa"
+  },
+  "viagem.tray_take": {
+    "en": "Take a tray of soup",
+    "pt-PT": "Tirar um tabuleiro com sopa",
+    "pt-BR": "Pegar uma bandeja com sopa"
+  },
+  "viagem.trays_gone": {
+    "en": "All the trays are out on the train",
+    "pt-PT": "Os tabuleiros andam todos por aí",
+    "pt-BR": "As bandejas estão todas por aí"
+  },
+  "viagem.serve_soup": {
+    "en": "Serve the passenger",
+    "pt-PT": "Servir o passageiro",
+    "pt-BR": "Servir o passageiro"
+  },
+  "viagem.serve_window": {
+    "en": "Close the window",
+    "pt-PT": "Fechar a janela",
+    "pt-BR": "Fechar a janela"
+  },
+  "viagem.serve_together": {
+    "en": "Help make the bed (it takes two)",
+    "pt-PT": "Ajudar a fazer a cama (são precisos dois)",
+    "pt-BR": "Ajudar a arrumar a cama (precisa de dois)"
+  },
+  "viagem.wants_soup": {
+    "en": "Wants soup: bring a tray from the dining car",
+    "pt-PT": "Quer sopa: traz um tabuleiro do restaurante",
+    "pt-BR": "Quer sopa: traga uma bandeja do restaurante"
+  },
+  "viagem.lift_lid": {
+    "en": "Lift {person}'s lid",
+    "pt-PT": "Levantar a tampa de {person}",
+    "pt-BR": "Levantar a tampa de {person}"
+  },
+  "viagem.ring_complained": {
+    "en": "{room}: angry",
+    "pt-PT": "{room}: queixa",
+    "pt-BR": "{room}: queixa"
+  },
+  "viagem.serving_soup": {
+    "en": "Serving...",
+    "pt-PT": "A servir...",
+    "pt-BR": "Servindo..."
+  },
+  "viagem.serving_window": {
+    "en": "Closing the window...",
+    "pt-PT": "A fechar a janela...",
+    "pt-BR": "Fechando a janela..."
+  },
+  "viagem.serving_together": {
+    "en": "Making the bed...",
+    "pt-PT": "A fazer a cama...",
+    "pt-BR": "Arrumando a cama..."
+  },
+  "viagem.one_missing": {
+    "en": "One more person needed. Call somebody!",
+    "pt-PT": "Falta uma pessoa. Chama alguém!",
+    "pt-BR": "Falta uma pessoa. Chame alguém!"
+  },
+  "viagem.noise_shout": {
+    "en": "A shout!",
+    "pt-PT": "Grito!",
+    "pt-BR": "Grito!"
+  },
+  "viagem.noise_whistle": {
+    "en": "Whistle",
+    "pt-PT": "Assobio",
+    "pt-BR": "Assobio"
+  },
+  "viagem.noise_knock": {
+    "en": "Knock knock",
+    "pt-PT": "Toc toc",
+    "pt-BR": "Toc toc"
+  },
+  "viagem.noise_cuckoo": {
+    "en": "Cuckoo! Cuckoo!",
+    "pt-PT": "Cu-cu! Cu-cu!",
+    "pt-BR": "Cuco! Cuco!"
+  },
+  "viagem.noise_alarm": {
+    "en": "Rrring!",
+    "pt-PT": "Trrrim!",
+    "pt-BR": "Trrrim!"
+  },
+  "viagem.noise_not_soup": {
+    "en": "\"This is not soup!\"",
+    "pt-PT": "\"Isto não é sopa!\"",
+    "pt-BR": "\"Isto não é sopa!\""
+  },
+  "viagem.offer": {
+    "en": "{person} offers you something",
+    "pt-PT": "{person} oferece-te uma coisa",
+    "pt-BR": "{person} oferece uma coisa a você"
+  },
+  "viagem.offer_full": {
+    "en": "{person} offers you something. You have one already",
+    "pt-PT": "{person} oferece-te uma coisa, mas já levas outra",
+    "pt-BR": "{person} oferece uma coisa, mas você já leva outra"
+  },
+  "viagem.offer_waiting": {
+    "en": "Waiting for {person} to accept",
+    "pt-PT": "À espera que {person} aceite",
+    "pt-BR": "Esperando {person} aceitar"
+  },
+  "viagem.offer_refused": {
+    "en": "Not accepted",
+    "pt-PT": "Não aceitou",
+    "pt-BR": "Não aceitou"
+  },
+  "viagem.station": {
+    "en": "Station {station} of {stations} · {place}",
+    "pt-PT": "Estação {station} de {stations} · {place}",
+    "pt-BR": "Estação {station} de {stations} · {place}"
+  },
+  "viagem.station_last": {
+    "en": "Station {station} of {stations} · {place}: everything counts double",
+    "pt-PT": "Estação {station} de {stations} · {place}: vale tudo a dobrar",
+    "pt-BR": "Estação {station} de {stations} · {place}: vale tudo em dobro"
+  },
+  "viagem.is_yours": {
+    "en": "This is yours",
+    "pt-PT": "Isto é teu",
+    "pt-BR": "Isto é seu"
+  },
+  "viagem.about_small": {
+    "en": "It fits in your coat.",
+    "pt-PT": "Cabe no casaco.",
+    "pt-BR": "Cabe no casaco."
+  },
+  "viagem.about_large": {
+    "en": "It shows in your hands.",
+    "pt-PT": "Vê-se na mão.",
+    "pt-BR": "Todos veem na sua mão."
+  },
+  "viagem.about_dirty": {
+    "en": "It stains your hands.",
+    "pt-PT": "Suja as mãos.",
+    "pt-BR": "Suja as mãos."
+  },
+  "viagem.about_noisy": {
+    "en": "If moved, it rings every 20 s.",
+    "pt-PT": "Se sair daqui, toca de 20 em 20 s.",
+    "pt-BR": "Se sair daqui, toca a cada 20 s."
+  },
+  "viagem.about_smelly": {
+    "en": "If moved, it smells.",
+    "pt-PT": "Se sair daqui, cheira mal.",
+    "pt-BR": "Se sair daqui, cheira mal."
+  },
+  "viagem.about_alive": {
+    "en": "If moved, it makes a bag shake.",
+    "pt-PT": "Se sair daqui, faz mexer a mala.",
+    "pt-BR": "Se sair daqui, faz a mala se mexer."
+  },
+  "viagem.about_normal": {
+    "en": "It gives nothing away.",
+    "pt-PT": "Não se denuncia.",
+    "pt-BR": "Não se entrega."
+  },
+  "viagem.notice_of": {
+    "en": "The inspector wants to see the bag of",
+    "pt-PT": "O fiscal quer ver a mala de",
+    "pt-BR": "O fiscal quer ver a mala de"
+  },
+  "viagem.notice_mine": {
+    "en": "The inspector wants to see your bag",
+    "pt-PT": "O fiscal quer ver a tua mala",
+    "pt-BR": "O fiscal quer ver a sua mala"
+  },
+  "viagem.sealed_of": {
+    "en": "The inspector sealed the bag of",
+    "pt-PT": "O fiscal selou a mala de",
+    "pt-BR": "O fiscal lacrou a mala de"
+  },
+  "viagem.sealed_mine": {
+    "en": "The inspector sealed your bag",
+    "pt-PT": "O fiscal selou a tua mala",
+    "pt-BR": "O fiscal lacrou a sua mala"
+  },
+  "viagem.everybody_sees": {
+    "en": "Everybody sees it",
+    "pt-PT": "Toda a gente vê",
+    "pt-BR": "Todo mundo está vendo"
+  },
+  "viagem.dirty_hands": {
+    "en": "Dirty hands",
+    "pt-PT": "Mãos sujas",
+    "pt-BR": "Mãos sujas"
+  },
+  "viagem.cover": {
+    "en": "Put it under the lid",
+    "pt-PT": "Meter debaixo da tampa",
+    "pt-BR": "Pôr embaixo da tampa"
+  },
+  "viagem.uncover": {
+    "en": "Move it to your coat",
+    "pt-PT": "Passar para o casaco",
+    "pt-BR": "Passar para o casaco"
+  },
+  "viagem.my_bag": {
+    "en": "Your bag",
+    "pt-PT": "A tua mala",
+    "pt-BR": "A sua mala"
+  },
+  "viagem.whose_bag": {
+    "en": "{person}'s bag",
+    "pt-PT": "Mala de {person}",
+    "pt-BR": "Mala de {person}"
+  },
+  "viagem.slot_empty": {
+    "en": "Empty",
+    "pt-PT": "Vazio",
+    "pt-BR": "Vazio"
+  },
+  "viagem.denied": {
+    "en": "Not now",
+    "pt-PT": "Agora não dá",
+    "pt-BR": "Agora não dá"
+  },
+  "viagem.hint_hide": {
+    "en": "Hide your item in somebody else's bag without being seen. Most coins at the end wins.",
+    "pt-PT": "Esconde o teu objeto na mala de outra pessoa, sem que te vejam. No fim, ganha quem tiver mais moedas.",
+    "pt-BR": "Esconda o seu objeto na mala de outra pessoa sem ninguém ver. No fim, vence quem tiver mais moedas."
+  },
+  "viagem.hint_bell": {
+    "en": "A bell: be the first to serve in that room. It pays coins, once a station.",
+    "pt-PT": "Uma campainha: sê o primeiro a servir nessa sala. Dá moedas, uma vez por estação.",
+    "pt-BR": "Uma campainha: seja o primeiro a servir nessa sala. Dá moedas, uma vez por estação."
+  },
+  "viagem.hint_notice": {
+    "en": "The inspector will open this bag. You have {seconds} {seconds|second|seconds} to take things out or put them in.",
+    "pt-PT": "O fiscal vai abrir esta mala. Tens {seconds} {seconds|segundo|segundos} para lá tirar ou meter coisas.",
+    "pt-BR": "O fiscal vai abrir esta mala. Você tem {seconds} {seconds|segundo|segundos} para tirar ou pôr coisas nela."
+  },
+  "viagem.hint_sealed": {
+    "en": "Sealed: nobody opens it now. He will open others too.",
+    "pt-PT": "Selada: já ninguém a abre. Ele vai abrir outras também.",
+    "pt-BR": "Lacrada: ninguém abre mais. Ele vai abrir outras também."
+  },
+  "viagem.hint_dark": {
+    "en": "In a tunnel nobody sees what you do.",
+    "pt-PT": "No túnel ninguém vê o que fazes.",
+    "pt-BR": "No túnel ninguém vê o que você faz."
+  },
+  "viagem.hint_dirty": {
+    "en": "Your hands are stained, and everybody sees them at the trial.",
+    "pt-PT": "Tens as mãos sujas, e no julgamento toda a gente as vê.",
+    "pt-BR": "Suas mãos estão sujas, e no julgamento todo mundo vê."
+  },
+  "viagem.hint_tray": {
+    "en": "Under the lid of the tray nobody sees what you carry, unless they lift it.",
+    "pt-PT": "Debaixo da tampa do tabuleiro ninguém vê o que levas, a não ser que a levante.",
+    "pt-BR": "Embaixo da tampa da bandeja ninguém vê o que você leva, a não ser que a levante."
+  },
+  "viagem.special_suspicious": {
+    "en": "Suspicious inspector",
+    "pt-PT": "Fiscal desconfiado",
+    "pt-BR": "Fiscal desconfiado"
+  },
+  "viagem.special_suspicious_rule": {
+    "en": "This time, the bags in the quietest rooms are in the most danger.",
+    "pt-PT": "Desta vez, as malas das salas mais caladas é que correm mais perigo.",
+    "pt-BR": "Desta vez, as malas das salas mais silenciosas correm mais perigo."
+  },
+  "viagem.special_dog": {
+    "en": "Sniffer dog",
+    "pt-PT": "Cão farejador",
+    "pt-BR": "Cão farejador"
+  },
+  "viagem.special_dog_rule": {
+    "en": "The inspector wants to see the bag that holds a smelly item.",
+    "pt-PT": "O fiscal quer ver a mala onde houver um objeto que cheira mal.",
+    "pt-BR": "O fiscal quer ver a mala onde houver um objeto que cheira mal."
+  },
+  "viagem.special_blackout": {
+    "en": "Power cut",
+    "pt-PT": "Avaria elétrica",
+    "pt-BR": "Pane elétrica"
+  },
+  "viagem.special_blackout_rule": {
+    "en": "The tunnel is longer: {seconds} seconds in the dark.",
+    "pt-PT": "O túnel é mais comprido: {seconds} segundos às escuras.",
+    "pt-BR": "O túnel é mais longo: {seconds} segundos no escuro."
+  },
+  "viagem.goal": {
+    "en": "It is in your own bag. If the inspector does not find it, you get coins: more in another bag.",
+    "pt-PT": "Está nesta mala, que é tua. Se o fiscal não o encontrar, ganhas moedas, e mais ainda noutra mala.",
+    "pt-BR": "Está nesta mala, que é sua. Se o fiscal não achar, você ganha moedas, e mais ainda em outra mala."
+  },
+  "viagem.hint_carry": {
+    "en": "Do not keep it: when the train brakes, the inspector catches whoever is carrying something.",
+    "pt-PT": "Não fiques com ele: quando o comboio travar, o fiscal apanha quem levar alguma coisa.",
+    "pt-BR": "Não fique com ele: quando o trem frear, o fiscal pega quem estiver levando alguma coisa."
+  },
+  "viagem.hint_noise": {
+    "en": "Shouting, whistling or knocking draws the inspector to the bags in that room. You have {points} a station. Talking is free.",
+    "pt-PT": "Gritar, assobiar ou bater chama o fiscal para as malas dessa sala. Tens {points} por estação. Falar é grátis.",
+    "pt-BR": "Gritar, assobiar ou bater atrai o fiscal para as malas dessa sala. Você tem {points} por estação. Falar é de graça."
+  },
+  "viagem.hint_brake": {
+    "en": "The train may brake at any moment. Whoever carries an item is caught with it.",
+    "pt-PT": "O comboio vai travar a qualquer momento. Quem levar um objeto é apanhado com ele.",
+    "pt-BR": "O trem vai frear a qualquer momento. Quem estiver com um objeto é pego com ele."
+  },
+  "viagem.hint_talk": {
+    "en": "Hold {talk} to talk. {wheel} opens the ready-made phrases.",
+    "pt-PT": "Mantém {talk} para falar. {wheel} abre as frases prontas.",
+    "pt-BR": "Segure {talk} para falar. {wheel} abre as frases prontas."
+  },
+  "viagem.hint_talk_press": {
+    "en": "Press {talk} to talk. {wheel} opens the ready-made phrases.",
+    "pt-PT": "Carrega em {talk} para falar. {wheel} abre as frases prontas.",
+    "pt-BR": "Aperte {talk} para falar. {wheel} abre as frases prontas."
+  },
+  "viagem.hint_phrases": {
+    "en": "{wheel} opens the ready-made phrases.",
+    "pt-PT": "{wheel} abre as frases prontas.",
+    "pt-BR": "{wheel} abre as frases prontas."
+  },
+  "viagem.left": {
+    "en": "{person} left",
+    "pt-PT": "{person} saiu",
+    "pt-BR": "{person} saiu"
+  },
+  "viagem.somebody": {
+    "en": "somebody",
+    "pt-PT": "alguém",
+    "pt-BR": "alguém"
+  },
+  "viagem.somebody_first": {
+    "en": "Somebody",
+    "pt-PT": "Alguém",
+    "pt-BR": "Alguém"
+  }
+}

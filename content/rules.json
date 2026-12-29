@@ -1,0 +1,18 @@
+{
+  "openMs": 2000, "noticeToSealMs": 15000, "tunnelMs": 8000, "tunnelNoticeMs": 2000, "noiseCooldownMs": 5000,
+  "noisePointsPerPlayer": 4, "bagCapacity": 3, "maxTrials": 3, "minValidVotes": 2,
+  "bagsOpened": 2, "bagsOpenedFull": 3, "fullTablePlayers": 6, "ownerVoteIgnoredFrom": 4,
+  "hiddenSmall": 2, "hiddenLarge": 4, "hiddenOwnBag": 1, "fineSmall": 2, "fineLarge": 3,
+  "framed": 1, "innocentFine": 1, "correctVote": 1, "wrongConvictionVote": 1, "lastStationMultiplier": 2,
+  "walkMmPerSecond": 3500, "runMmPerSecond": 5500, "crouchMmPerSecond": 1800,
+  "bagReachMm": 1500, "latchHeardMm": 5000,
+  "boardingMs": 10000, "noticeFromMs": 25000, "noticeToMs": 35000, "tunnelFromMs": 52000, "tunnelToMs": 60000,
+  "brakeAfterTunnelMs": 2000, "journeyMs": 85000,
+  "inspectionMs": 5000, "discussionMs": 15000, "votingMs": 5000, "replayMs": 15000, "stations": 5, "fewestPlayers": 3, "itemKinds": 12,
+  "bell1FromMs": 4000, "bell1ToMs": 8000, "bell2FromMs": 17000, "bell2ToMs": 21000, "bell3FromMs": 1000, "bell3ToMs": 3000,
+  "bell5FromMs": 11000, "bell5ToMs": 13000, "bell6FromMs": 6000, "bell6ToMs": 8000, "bellsFiveFrom": 5, "bellsSixFrom": 6,
+  "bellPatienceMs": 15000, "soupMs": 2000, "windowMs": 4000, "togetherMs": 3000, "tip": 1, "tipsPerStation": 1,
+  "trays": 2, "traysFull": 3, "traysFullFrom": 5, "lidOpenMs": 3000, "lidWaitMs": 5000, "shownMs": 3000,
+  "serviceReachMm": 1500, "lidReachMm": 1500, "gestureMs": 1000,
+  "handOverMm": 1500, "offerMs": 5000, "noiseGapMs": 1000, "itemRingMs": 20000, "guessMs": 0, "fastestMmPerSecond": 7400, "catchUpMm": 3000, "specialsFromStation": 0, "blackoutMs": 16000, "handsMs": 2500, "phraseGapMs": 1500, "voiceHeardMm": 8000, "voiceInTunnelMm": 2000, "shoutHeardMm": 16000, "whistleHeardMm": 16000, "knockHeardMm": 16000, "itemRingHeardMm": 12000
+}

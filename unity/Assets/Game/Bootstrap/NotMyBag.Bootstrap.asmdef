@@ -1,0 +1,22 @@
+{
+  "name": "NotMyBag.Bootstrap",
+  "rootNamespace": "NotMyBag.Bootstrap",
+  "references": [
+    "NotMyBag.Rules",
+    "NotMyBag.Text",
+    "NotMyBag.Net",
+    "NotMyBag.Client",
+    "NotMyBag.Match",
+    "NotMyBag.Host",
+    "NotMyBag.UI",
+    "NotMyBag.Audio",
+    "NotMyBag.Voice",
+    "NotMyBag.Steam",
+    "NotMyBag.MicTest",
+    "MetaVoiceChat",
+    "FishNet.Runtime",
+    "Unity.RenderPipelines.Core.Runtime",
+    "Unity.RenderPipelines.Universal.Runtime",
+    "Unity.InputSystem"
+  ]
+}

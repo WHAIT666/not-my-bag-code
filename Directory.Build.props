@@ -1,0 +1,7 @@
+<Project>
+  <!-- Build output stays out of src, so Unity never imports it from the local package. -->
+  <PropertyGroup>
+    <ArtifactsPath>$(MSBuildThisFileDirectory)artifacts</ArtifactsPath>
+    <UseArtifactsOutput>true</UseArtifactsOutput>
+  </PropertyGroup>
+</Project>
