@@ -24,7 +24,7 @@ The sounds, voices, music, fonts, models and third-party libraries are not here,
 ## Start reading here
 
 - **One player's PC knows the answer, and nobody else is told.** `unity/Assets/Game/Host/Pure` decides what each seat is sent.
-- **The proof is twin matches.** Two matches that differ in one secret must send the other players exactly the same bytes until the verdict. See `src/Rules.Tests/ToldTests.cs`.
+- **The proof is twin matches.** Two matches that differ in one secret must send the other players exactly the same bytes until the verdict. See `src/Rules.Tests/SecretsTests.cs`.
 - **A changed copy of the game attacks the table.** See `src/Rules.Tests/HostileTests.cs`.
 
 ## Run the tests
