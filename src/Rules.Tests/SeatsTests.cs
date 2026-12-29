@@ -66,7 +66,7 @@ public class SeatsTests
             Numbered(view.Sounds, s => { s.Who = Of(s.Who); return s; });
             Numbered(view.Lines, l => { (l.Who, l.About) = (Of(l.Who), Of(l.About)); return l; });
             Numbered(view.Rings, r => { r.ServedBy = Bits(r.ServedBy, 1); return r; });
-            (view.BestLiar, view.Victim) = (Of(view.BestLiar), Of(view.Victim));
+            (view.BestLiar, view.Victim, view.Away) = (Of(view.BestLiar), Of(view.Victim), Bits(view.Away, 1));
             (view.NoticeBag, view.Accused, view.MyVote, view.MyBagInUse, view.OfferFrom, view.MyOffer) = (Of(view.NoticeBag), Of(view.Accused), Of(view.MyVote), Of(view.MyBagInUse), Of(view.OfferFrom), Of(view.MyOffer));
             (view.Shaking, view.HeardAt, view.Latches) = (Bits(view.Shaking, 1), Bits(view.HeardAt, 3), Bits(view.Latches, 2) | Bits(view.Latches, 2, Table.MaxSeats));
             return view;
