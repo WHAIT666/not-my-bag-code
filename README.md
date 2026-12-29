@@ -18,6 +18,7 @@ It is a finished prototype, published by Outage Studios, which is one person. Th
 | `unity/Assets/Game` | The game's own code: host, client, voice, menus, camera |
 | `art` | The Blender scripts that make the train, the puppets and the objects |
 | `docs/pesquisa` | Reference rounds and matches. Separate programs, each written from the rulebook, agreed on them |
+| `THIRD-PARTY-NOTICES.txt` | The licences of the libraries that the finished game uses. The libraries are not here |
 
 The sounds, voices, music, fonts, models and third-party libraries are not here, so **the Unity project does not open from this repository**. The rules and their tests do build and run. Some folder names, and the comments in some scripts, are in Portuguese.
 
